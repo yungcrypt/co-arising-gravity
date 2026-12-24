@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "Potential-Depth Decoherence and the Co-Arising Scaling Law in Relativistic Modified Gravity: Full-Covariance Bayesian Evidence, Blind REXCESS Cluster Validation, and Linear Cosmology Constraints",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "This paper formulates and empirically audits a covariant metric-vector-scalar modified gravity model in the Aether-Scalar-Tensor / Extended MOND (AeST/EMOND) effective-theory class governed by a single rational quadratic response function — the Co-Arising Scaling Law — in dimensionless gravitational potential depth x = |Phi|/c^2: R(x) = R_0 [1 + (x/x_0)^2]^s (s = +1 or -1). In shallow galactic wells (x << x_0), the scalar tension field remains phase-coherent and reproduces the galactic Radial Acceleration Relation directly from baryons; in deep cluster wells (x >> x_0), spatial coherence decays while the effective acceleration scale rises and the temporal condensate behaves as a pressureless, electromagnetically inert dark fluid. Under a full 161x161 block covariance matrix across SPARC spirals, Lovisari groups, X-COP clusters, and CLASH cores, referencing potentials to the physical FLRW turnaround boundary (2 R_200) eliminates the un-truncated R_200 weak-lensing excess (1.01x), yields strong Bayesian evidence over Hydro-LCDM (ln B = +44.73), and predicts 31 unseen REXCESS clusters blindly with zero free parameters (0.0597-0.0823 dex RMS). Linear perturbation audits tighten the healing length to xi <= 2.0 kpc, passing 4/4 dissociative cluster mergers and a 20-point Planck + DESI DR1 2024 BAO + eBOSS RSD test (Delta chi^2 = +0.08), while identifying four decisive near-term falsification tests including a +14% Euclid/DESI cluster-outskirt lensing excess at 3 R_500 and an unresolved +3.9 sigma tension in the Virgo UDG VLSB-B.",
+    "keywords": [
+      "Modified gravity",
+      "AeST",
+      "EMOND",
+      "Radial Acceleration Relation",
+      "Galaxy clusters",
+      "REXCESS",
+      "Ultra-diffuse galaxies",
+      "Cosmology",
+      "DESI BAO",
+      "Dark matter"
+    ],
+    "references": [
+      "Lelli, F., McGaugh, S. S., & Schombert, J. M. (2016). SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves. The Astronomical Journal, 152, 157.",
+      "Clowe, D., Bradac, M., Gonzalez, A. H., Markevitch, M., Randall, S. W., Jones, C., & Zaritsky, D. (2006). A Direct Empirical Proof of the Existence of Dark Matter. The Astrophysical Journal Letters, 648, L109-L113.",
+      "Skordis, C., & Zlosnik, T. (2021). New Relativistic Theory for Modified Newtonian Dynamics. Physical Review Letters, 127, 161302.",
+      "Zhao, H. S., & Famaey, B. (2012). Unifying All Mass Discrepancies with One Effective Gravity Law? Physical Review D, 86, 067301.",
+      "Eckert, D., Ghirardini, V., Ettori, S., et al. (2019). Non-thermal pressure support in X-COP galaxy clusters. Astronomy & Astrophysics, 621, A40.",
+      "Ettori, S., Ghirardini, V., Eckert, D., et al. (2019). Hydrostatic mass profiles in X-COP galaxy clusters. Astronomy & Astrophysics, 621, A39.",
+      "Lovisari, L., Reiprich, T. H., & Schellenberger, G. (2015). Scaling properties of a complete X-ray selected galaxy group sample. Astronomy & Astrophysics, 573, A118.",
+      "Tian, Y., Umetsu, K., Ko, C.-M., Donahue, M., & Chiu, I.-N. (2020). The Radial Acceleration Relation in CLASH Galaxy Clusters. The Astrophysical Journal, 896, 70.",
+      "Pratt, G. W., Croston, J. H., Arnaud, M., & Bohringer, H. (2009). Galaxy cluster X-ray luminosity scaling relations from a representative local sample (REXCESS). Astronomy & Astrophysics, 498, 361-378.",
+      "Arnaud, M., Pratt, G. W., Piffaretti, R., Bohringer, H., Croston, J. H., & Pointecouteau, E. (2010). The universal galaxy cluster pressure profile from a representative sample of nearby systems (REXCESS) and the Y_SZ-M_500 relation. Astronomy & Astrophysics, 517, A92.",
+      "DESI Collaboration, Adame, A. G., et al. (2024). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. arXiv:2404.03002.",
+      "Alam, S., Aubert, M., Avila, S., et al. (2021). Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory. Physical Review D, 103, 083533.",
+      "Gannon, J. S., Forbes, D. A., Romanowsky, A. J., Ferre-Mateu, A., Couch, W. J., & Brodie, J. P. (2024). A catalogue of ultra-diffuse galaxies with spectroscopic data. Monthly Notices of the Royal Astronomical Society, 527, 2114-2128.",
+      "Toloba, E., Sales, L. V., Lim, S., et al. (2023). The Next Generation Virgo Cluster Survey (NGVS). XXXV. First Kinematical Clues of Overly Massive Dark Matter Halos in Several Ultra-Diffuse Galaxies in the Virgo Cluster. The Astrophysical Journal, 951, 77."
+    ]
+  }
+}
