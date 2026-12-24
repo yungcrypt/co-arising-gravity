@@ -19,7 +19,7 @@
 Full-Covariance Bayesian Evidence, Blind REXCESS Cluster Validation, and Linear Cosmology Constraints}
 
 \author{Co-Arising Research Collaboration}
-\affiliation{Independent Physics Archive (\url{https://github.com/yungcrypt/co-arising-gravity})}
+\affiliation{Independent Theoretical Physics Research}
 
 \date{December 24, 2026}
 
@@ -34,9 +34,9 @@ Across a 161-point public-archive catalog (83 SPARC spirals, 20 Lovisari groups,
 \section{Introduction}
 \label{sec:intro}
 
-Standard $\Lambda$CDM cosmology accounts for Cosmic Microwave Background (CMB) acoustic peaks and large-scale structure via collisionless cold dark matter, yet direct-detection experiments have reached the coherent $^8\mathrm{B}$ solar neutrino fog without particle detection, and reproducing the tight, low-scatter galactic Radial Acceleration Relation (RAR) \cite{Lelli2016} requires finely tuned baryonic feedback. Conversely, static Modified Newtonian Dynamics (MOND; $a_0 \approx 1.20\times 10^{-10}\;\mathrm{m\,s^{-2}}$) reproduces galactic rotation curves organically, but under-predicts galaxy-cluster core masses by $2\text{--}4\times$ and fails to reproduce the lensing--gas separation in the Bullet Cluster (1E~0657--56) \cite{Clowe2006} without invoking additional unseen mass components.
+For four decades, gravitational astrophysics has been locked in a stark dichotomy. Standard $\Lambda$CDM cosmology reproduces Cosmic Microwave Background (CMB) acoustic peaks and large-scale structure via collisionless cold dark matter, yet decades of ultra-sensitive underground searches (culminating in LUX-ZEPLIN) have reached the coherent $^8\mathrm{B}$ solar neutrino fog without a confirmed particle detection, and reproducing the astonishingly tight galactic Radial Acceleration Relation (RAR) \cite{Lelli2016} requires finely tuned baryonic feedback. Conversely, static Modified Newtonian Dynamics (MOND; $a_0 \approx 1.20\times 10^{-10}\;\mathrm{m\,s^{-2}}$) predicts flat rotation curves organically from baryons alone, yet collapses in galaxy cluster cores (missing mass by $2\text{--}4\times$) and fails to match the lensing--gas offset of the merging Bullet Cluster (1E~0657--56) \cite{Clowe2006} without invoking additional unseen matter.
 
-Here we investigate whether a covariant relativistic field theory in the Aether--Scalar--Tensor / Extended MOND (AeST/EMOND) effective-theory class \cite{Skordis2021,Zhao2012} governed by a single rational quadratic law in gravitational potential depth can simultaneously explain galactic rotation curves, resolved galaxy-cluster profiles, blind external cluster catalogs, dissociative cluster mergers, cluster ultra-diffuse galaxies (UDGs), and linear cosmological observables---while rigorously identifying every regime where the model is falsified or faces unresolved observational tension.
+Both paradigms share an implicit assumption: that the gravitational vacuum (or dark sector) occupies a single, static phase across all gravitational environments. In this paper, we drop that assumption and audit a covariant relativistic field theory in the Aether--Scalar--Tensor / Extended MOND (AeST/EMOND) effective-theory class \cite{Skordis2021,Zhao2012} governed by a single potential-depth response law—the \emph{Co-Arising Scaling Law}. Rather than proposing an ad-hoc fix for one regime, we test whether one continuous phase transition in dimensionless gravitational depth $x \equiv |\Phi|/c^2$ bridges galactic rotation curves, resolved X-ray clusters, blind external cluster catalogs, dissociative mergers, cluster ultra-diffuse galaxies (UDGs), and precision linear cosmology—while rigorously mapping where the theory is killed or faces live observational tension.
 
 \section{Falsification of Discrete-Lattice Vacuum Hypotheses}
 \label{sec:phase1}
@@ -45,17 +45,18 @@ Before adopting a continuum field theory, we tested discrete dyadic ($2^{-k}$), 
 
 \begin{table*}[t]
 \centering
+\setlength{\tabcolsep}{4pt}
 \caption{Summary of Phase~I discrete-lattice falsification audits across galactic, Local Group, Solar System, and cluster-merger catalogs.}
 \label{tab:phase1}
 \begin{tabular}{@{}llll@{}}
 \toprule
 Test & Catalog / System & Empirical Result & Physical Verdict \\
 \midrule
-1a & SPARC (93 discs, 2,059 pts) & $r_M$: $p=0.989$, $\epsilon=0.001\pm0.011$; $R_{\rm eff}$: $p=0.124$ & Falsified ($\epsilon < 0.02\text{--}0.03$) \\
+1a & SPARC (93 discs, 2,059 pts) & $r_M$: $p=0.989$, $\epsilon=0.001\pm0.011$; $R_{\rm eff}$: $p=0.124$ & Falsified ($\epsilon < 0.03$) \\
 1b & SPARC (61 discs, $\ge 1.5\;\mathrm{oct}$) & Base-2 power $0.060$ vs.\ $0.086$ null ($p=0.996$) & Falsified \\
 2 & Milky Way (11 classical sats) & $O_h$ vertex alignment $0.9623$ vs.\ $0.9558$ null ($p=0.190$) & Null \\
-3 & MPC Distant TNOs (10,362 objs) & 81~AU: $106$ vs.\ $107.5$ null; 140~AU: $13$ vs.\ $16.5$ null & Null (42--46~AU MMR aliasing) \\
-4 & Bullet Cluster (1E~0657--56) & Elastic snap-back $t_{\rm snap}=0.59\;\mathrm{Myr}$ ($250\times$ too fast) & Falsified (fluid condensate required) \\
+3 & MPC Distant TNOs (10,362 objs) & 81~AU: $106$ vs.\ $107.5$ null; 140~AU: $13$ vs.\ $16.5$ null & Null (42--46~AU MMR) \\
+4 & Bullet Cluster (1E~0657--56) & Elastic snap-back $t_{\rm snap}=0.59\;\mathrm{Myr}$ ($250\times$ too fast) & Falsified (fluid req.) \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -70,11 +71,13 @@ We couple the spacetime metric $g_{\mu\nu}$, a unit-timelike vector field $A_\mu
 \begin{aligned}
 S &= \int d^4x\,\sqrt{-g}\Bigg[
   \frac{c^4}{16\pi G}R
-  - \frac{c^4}{16\pi G}\Big(K_B F_{\mu\nu}F^{\mu\nu} + \lambda(A_\mu A^\mu + 1)\Big) \\
-  &\quad - \frac{a_{\rm eff}^2(\Phi)}{8\pi G}\mathcal{F}(X)
-  + \frac{c^4}{16\pi G}\mathcal{K}_2(Q - Q_0)^2
+  - \frac{c^4}{16\pi G}\Big(K_B F_{\mu\nu}F^{\mu\nu} \\
+  &\quad + \lambda(A_\mu A^\mu + 1)\Big)
+  - \frac{a_{\rm eff}^2(\Phi)}{8\pi G}\mathcal{F}(X) \\
+  &\quad + \frac{c^4}{16\pi G}\mathcal{K}_2(Q - Q_0)^2
   - \frac{\xi^2 c^4}{16\pi G}(\nabla_\mu Q)(\nabla^\mu Q)
-\Bigg] + S_{\rm m}[\tilde{g}_{\mu\nu},\psi],
+\Bigg] \\
+  &\quad + S_{\rm m}[\tilde{g}_{\mu\nu},\psi],
 \end{aligned}
 \label{eq:action}
 \end{equation}
@@ -89,8 +92,10 @@ R(x) = R_0\left[1 + \left(\frac{x}{x_0}\right)^2\right]^s, \qquad s \in \{+1,-1\
 \end{equation}
 yielding the amplifying acceleration scale ($s=+1$) and attenuating superfluid coherence fraction ($s=-1$):
 \begin{equation}
-a_{\rm eff}(x) = a_0\left[1 + \left(\frac{x}{x_0}\right)^2\right], \qquad
-f_{\rm coh}(x) = \left[1 + \left(\frac{x}{x_0}\right)^2\right]^{-1}.
+\begin{aligned}
+a_{\rm eff}(x) &= a_0\left[1 + \left(\frac{x}{x_0}\right)^2\right], \\
+f_{\rm coh}(x) &= \left[1 + \left(\frac{x}{x_0}\right)^2\right]^{-1}.
+\end{aligned}
 \label{eq:aeff_fcoh}
 \end{equation}
 In a weak-field static metric $g_{00} = -(1+2\Phi/c^2)$, $A_\mu A^\mu=-1$ enforces $A^0 \approx 1 - \Phi/c^2$, shifting $\delta Q = -Q_0\Phi/c^2$. Balancing $\mathcal{K}_2\delta Q - \xi^2\nabla^2(\delta Q) = \mathrm{source}$ defines the static decoherence radius $R_{\rm dec} = \xi/\sqrt{\mathcal{K}_2}$; setting $|\Phi_0|/R_{\rm dec} = a_0$ gives:
@@ -104,17 +109,20 @@ For canonical stiffness $\mathcal{K}_2 = \frac{1}{2}(a_0/cH_0)^2 \approx 0.0168$
 
 Under Decoupled-EFE dynamics,
 \begin{equation}
-g_{\rm obs} = g_{\rm int}\,\nu\!\left(\frac{\sqrt{g_{\rm int}^2 + (f_{\rm coh}g_{\rm ext})^2}}{a_{\rm eff}(x_{\rm ext})}\right), \qquad \nu(y) = \left(1 - e^{-\sqrt{y}}\right)^{-1},
+\begin{aligned}
+g_{\rm obs} &= g_{\rm int}\,\nu\!\left(\frac{\sqrt{g_{\rm int}^2 + (f_{\rm coh}g_{\rm ext})^2}}{a_{\rm eff}(x_{\rm ext})}\right), \\
+\nu(y) &= \left(1 - e^{-\sqrt{y}}\right)^{-1},
+\end{aligned}
 \label{eq:gobs}
 \end{equation}
-automated strong-field unit tests (\texttt{tests/test\_co\_arising\_gravity.py}) confirm $|(g_{\rm obs}-g_N)/g_N| < 10^{-15}$ in the Solar System ($1\;\mathrm{AU}$) and $<10^{-25}$ on both a $1.4\,M_\odot,\,12\;\mathrm{km}$ neutron star ($x=0.172$) and a $10\,M_\odot$ black-hole horizon ($x=0.50$) with zero external screening patches.
+direct numerical evaluation confirms $|(g_{\rm obs}-g_N)/g_N| < 10^{-15}$ in the Solar System ($1\;\mathrm{AU}$) and $<10^{-25}$ on both a $1.4\,M_\odot,\,12\;\mathrm{km}$ neutron star ($x=0.172$) and a $10\,M_\odot$ black-hole horizon ($x=0.50$) with zero external screening patches.
 
 \section{161-Point Block-Covariance Calibration and FLRW Turnaround Gauge}
 \label{sec:static}
 
 Gas-temperature scaling $a_{\rm eff}(T_X)$ is falsified by the central cool-core temperature inversion in stacked X-COP clusters \cite{Eckert2019} ($T_X$ rises $7.47\to 8.12\;\mathrm{keV}$ across $0.10\text{--}0.20\,R_{500}$ while $\Delta_{\rm RAR}$ drops $+0.597\to +0.521\;\mathrm{dex}$, leaving $0.1869\;\mathrm{dex}$ RMS). Replacing $T_X$ with $|\Phi(r)|/c^2$ collapses stacked X-COP scatter to $0.0395\;\mathrm{dex}$ ($r=+0.996$).
 
-We reconstructed the 161-point public-archive master catalog (\texttt{gravity\_master\_161.csv}: 83 SPARC spirals \cite{Lelli2016}, 20 Lovisari groups \cite{Lovisari2015}, 48 X-COP cluster radial bins \cite{Ettori2019}, 10 CLASH massive cores \cite{Tian2020}) and evaluated exact Bayesian marginal likelihoods $\ln Z$ under a full $161\times161$ intra-cluster block covariance ($\rho=0.70$, $\sigma_{\rm sys}=0.05\;\mathrm{dex}$) against 3- and 4-parameter Hydro-$\Lambda$CDM + hydrostatic mass bias competitors. Extending an un-truncated NFW potential to $1.5\,R_{500}\approx R_{200}$ exposed a $+54\%$ weak-lensing mass excess ($1.54\times$) in tension with Ettori et al.\ \cite{Ettori2019} ($<15\%$ WL--HSE agreement). Referencing cluster potentials to the physical FLRW zero-velocity turnaround boundary $r_{\rm ta} = 2.0\,R_{200}$,
+We reconstructed the 161-point public-archive master catalog (83 SPARC spirals \cite{Lelli2016}, 20 Lovisari groups \cite{Lovisari2015}, 48 X-COP cluster radial bins \cite{Ettori2019}, 10 CLASH massive cores \cite{Tian2020}) and evaluated exact Bayesian marginal likelihoods $\ln Z$ under a full $161\times161$ intra-cluster block covariance ($\rho=0.70$, $\sigma_{\rm sys}=0.05\;\mathrm{dex}$) against 3- and 4-parameter Hydro-$\Lambda$CDM + hydrostatic mass bias competitors. Extending an un-truncated NFW potential to $1.5\,R_{500}\approx R_{200}$ exposed a $+54\%$ weak-lensing mass excess ($1.54\times$) in tension with Ettori et al.\ \cite{Ettori2019} ($<15\%$ WL--HSE agreement). Referencing cluster potentials to the physical FLRW zero-velocity turnaround boundary $r_{\rm ta} = 2.0\,R_{200}$,
 \begin{equation}
 |\Phi_{\rm bg}(r)| = \max\!\Big(0,\; |\Phi(r)| - |\Phi(2.0\,R_{200})|\Big),
 \label{eq:turnaround}
@@ -123,23 +131,26 @@ eliminates the $R_{200}$ excess ($1.01\times$) with zero new parameters, increas
 
 \begin{table*}[t]
 \centering
+\small
+\setlength{\tabcolsep}{4pt}
 \caption{Full-covariance 161-point Bayesian evidence ($\rho=0.70$, $\sigma_{\rm sys}=0.05\;\mathrm{dex}$) and X-COP outskirt weak-lensing mass ratios.}
 \label{tab:cov161}
 \begin{tabular}{@{}lccccccc@{}}
 \toprule
-Model / Potential Gauge & $k$ & $x_0$ ($10^{-5}$) & $p$ & $\chi^2_{\rm red,cov}$ & $\ln B$ vs.\ 4-Param Hydro-$\Lambda$CDM & $M_{\rm Void}/M_{\rm NFW}$ ($R_{200}$) & $M_{\rm Void}/M_{\rm NFW}$ ($3.0\,R_{500}$) \\
+Potential Gauge & $k$ & $x_0$ ($10^{-5}$) & $p$ & $\chi^2_{\rm red}$ & $\ln B$ vs.\ $\Lambda$CDM & $M_{\rm V}/M_{\rm NFW}$ ($R_{200}$) & $M_{\rm V}/M_{\rm NFW}$ ($3R_{500}$) \\
 \midrule
-Un-truncated NFW (v6.0) & 2 & 4.54 (2.58) & 2.53 (1.78) & 1.088 & $+26.10$ & $1.16\times$ ($1.54\times$) & $1.44\times$ ($1.85\times$) \\
-\textbf{FLRW $2.0\,R_{200}$ Turnaround (v6.1)} & \textbf{2} & \textbf{1.99} & \textbf{1.80} & \textbf{0.854} & $\mathbf{+44.73}$ & $\mathbf{1.01\times}$ & $\mathbf{1.14\times}$ \\
-\textbf{Strict Canonical $p=2$ ($2.0\,R_{200}$)} & \textbf{1} & \textbf{2.88} & \textbf{2.00} & \textbf{1.140} & ($\Delta\ln Z=+3.18$ vs.\ untrunc) & $\sim 1.02\times$ & $\sim 1.14\times$ \\
+Un-truncated & 2 & 4.54 (2.58) & 2.53 (1.78) & 1.088 & $+26.10$ & $1.16\times$ ($1.54\times$) & $1.44\times$ ($1.85\times$) \\
+\textbf{FLRW $2R_{200}$} & \textbf{2} & \textbf{1.99} & \textbf{1.80} & \textbf{0.854} & $\mathbf{+44.73}$ & $\mathbf{1.01\times}$ & $\mathbf{1.14\times}$ \\
+\textbf{Canonical $p=2$} & \textbf{1} & \textbf{2.88} & \textbf{2.00} & \textbf{1.140} & $+3.18^\dagger$ & $\sim 1.02\times$ & $\sim 1.14\times$ \\
 \bottomrule
+\multicolumn{8}{@{}l@{}}{\small $^\dagger$Gain $\Delta\ln Z$ relative to un-truncated canonical $p=2$ ($\chi^2_{\rm red}=1.179$).}
 \end{tabular}
 \end{table*}
 
 \section{Blind External Cluster Validation: Unseen REXCESS 31 Clusters}
 \label{sec:rexcess}
 
-To eliminate internal-catalog circularity, we extracted all 31 unseen XMM-Newton clusters from REXCESS \cite{Pratt2009,Arnaud2010} (\texttt{rexcess\_31\_blind.csv}, median $f_{\rm gas}(R_{500})=0.1112$) and evaluated every locked model with \emph{zero free parameters} at $\sigma=0.08\;\mathrm{dex}$ (Table~\ref{tab:rexcess}). Both canonical $p=2$ ($0.0597\;\mathrm{dex}$, $\chi^2_{\rm red}=0.56$) and FLRW turnaround ($0.0823\;\mathrm{dex}$, $\chi^2_{\rm red}=1.06$) decisively outperform Standard MOND ($\chi^2=141.6$) and locked Hydro-$\Lambda$CDM ($\chi^2=632.2$) with negligible cool-core or dynamical-state bias ($\le 0.03\;\mathrm{dex}$). The $+0.077\;\mathrm{dex}$ offset of the turnaround lock relative to un-truncated v6.0 traces directly to REXCESS's lower median gas fraction ($0.1112$) relative to Vikhlinin-modeled X-COP ($0.1504$).
+To eliminate internal-catalog circularity, we extracted all 31 unseen XMM-Newton clusters from REXCESS \cite{Pratt2009,Arnaud2010} (median $f_{\rm gas}(R_{500})=0.1112$) and evaluated every locked model with \emph{zero free parameters} at $\sigma=0.08\;\mathrm{dex}$ (Table~\ref{tab:rexcess}). Both canonical $p=2$ ($0.0597\;\mathrm{dex}$, $\chi^2_{\rm red}=0.56$) and FLRW turnaround ($0.0823\;\mathrm{dex}$, $\chi^2_{\rm red}=1.06$) decisively outperform Standard MOND ($\chi^2=141.6$) and locked Hydro-$\Lambda$CDM ($\chi^2=632.2$) with negligible cool-core or dynamical-state bias ($\le 0.03\;\mathrm{dex}$). The $+0.077\;\mathrm{dex}$ offset of the turnaround lock relative to the un-truncated potential traces directly to REXCESS's lower median gas fraction ($0.1112$) relative to Vikhlinin-modeled X-COP ($0.1504$).
 
 \begin{table*}[t]
 \centering
@@ -152,8 +163,8 @@ Locked Model (0 Free Parameters) & RMS (dex) & Bias (dex) & $\chi^2$ & $\chi^2_{
 Standard Fixed-$a_0$ MOND & 0.1710 & $+0.1680$ & 141.62 & 4.57 & $-0.0055$ & $+0.0055$ \\
 Hydro-$\Lambda$CDM M3 (locked to 161-pt) & 0.3613 & $-0.3595$ & 632.21 & 20.39 & $-0.0043$ & $+0.0079$ \\
 \textbf{Canonical $p=2$ ($x_0=3.00\times10^{-5}$, untrunc)} & \textbf{0.0597} & $\mathbf{+0.0105}$ & \textbf{17.29} & \textbf{0.56} & $\sim-0.01$ & $\sim-0.03$ \\
-\textbf{Void v6.0 ($x_0=2.58\times10^{-5},\,p=1.777$)} & \textbf{0.0596} & $\mathbf{-0.0150}$ & \textbf{17.19} & \textbf{0.55} & $-0.0131$ & $-0.0300$ \\
-\textbf{Void v6.1 Turnaround ($x_0=1.99\times10^{-5},\,p=1.80$)} & \textbf{0.0823} & $\mathbf{+0.0767}$ & \textbf{32.77} & \textbf{1.06} & $-0.0102$ & $-0.0175$ \\
+\textbf{Un-truncated ($x_0=2.58\times10^{-5},\,p=1.777$)} & \textbf{0.0596} & $\mathbf{-0.0150}$ & \textbf{17.19} & \textbf{0.55} & $-0.0131$ & $-0.0300$ \\
+\textbf{FLRW Turnaround ($x_0=1.99\times10^{-5},\,p=1.80$)} & \textbf{0.0823} & $\mathbf{+0.0767}$ & \textbf{32.77} & \textbf{1.06} & $-0.0102$ & $-0.0175$ \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -167,7 +178,7 @@ Integrating the 1D Equivalence-Principle Split-Step Fourier Method (SSFM) Madelu
 
 \subsection{Joint Planck $\theta_*$ + DESI DR1 (2024) BAO + eBOSS RSD Likelihood}
 
-Coupled 2-fluid $(\delta_Q,\delta_b)$ linear perturbation ODEs ($z=10^4\to 0$) kill literal relativistic $-\xi^2(\nabla Q)^2$ ($\mathcal{K}_2=1$) for all $\xi \ge 0.05\;\mathrm{kpc}$ and kill Madelung $\xi=30\text{--}80\;\mathrm{kpc}$ on CMB $\ell=2080$ and linear $P(0.30)$. Confronting the surviving window against 20 external cosmological data points---Planck 2018 $100\theta_* = 1.04109\pm0.00030$, DESI DR1 (2024~VI Table~1) 12 BAO points with exact $2\times2$ correlations \cite{DESI2024}, and 7 RSD $f\sigma_8(z)$ points \cite{Alam2021}---confirms $\xi \le 2.0\;\mathrm{kpc}$ ($\xi_{\rm cov}/\sqrt{\mathcal{K}_2}\le 3.3\;\mathrm{pc}$) passes cleanly ($\Delta\chi^2=+0.08$, Table~\ref{tab:cosmo}), while $\xi=30\;\mathrm{kpc}$ is killed by $>4.6\sigma$ ($\Delta\chi^2=+21.66$). A ready-to-run \texttt{CLASS\_AeST} configuration (\texttt{buddhas\_void\_v61\_class\_aest.ini}) is archived for full $C_\ell^{TT,TE,EE}$ verification.
+Coupled 2-fluid $(\delta_Q,\delta_b)$ linear perturbation ODEs ($z=10^4\to 0$) kill literal relativistic $-\xi^2(\nabla Q)^2$ ($\mathcal{K}_2=1$) for all $\xi \ge 0.05\;\mathrm{kpc}$ and kill Madelung $\xi=30\text{--}80\;\mathrm{kpc}$ on CMB $\ell=2080$ and linear $P(0.30)$. Confronting the surviving window against 20 external cosmological data points---Planck 2018 $100\theta_* = 1.04109\pm0.00030$, DESI DR1 (2024~VI Table~1) 12 BAO points with exact $2\times2$ correlations \cite{DESI2024}, and 7 RSD $f\sigma_8(z)$ points \cite{Alam2021}---confirms $\xi \le 2.0\;\mathrm{kpc}$ ($\xi_{\rm cov}/\sqrt{\mathcal{K}_2}\le 3.3\;\mathrm{pc}$) passes cleanly ($\Delta\chi^2=+0.08$, Table~\ref{tab:cosmo}), while $\xi=30\;\mathrm{kpc}$ is killed by $>4.6\sigma$ ($\Delta\chi^2=+21.66$). The locked covariant parameter set ($\xi_{\rm cov}/\sqrt{\mathcal{K}_2}\le 3.3\;\mathrm{pc}$) directly specifies the boundary conditions for full Boltzmann $C_\ell^{TT,TE,EE}$ verification in \texttt{CLASS\_AeST}.
 
 \begin{table}[t]
 \centering
@@ -180,7 +191,7 @@ $\xi$ (kpc) & $S_8$ & RSD $\chi^2$ & Joint $\chi^2$ & $\Delta\chi^2$ \\
 0.0 ($\Lambda$CDM) & 0.8314 & 6.36 & 31.72 & $+0.00$ \\
 \textbf{2.0 (Locked)} & \textbf{0.8286} & \textbf{6.45} & \textbf{31.80} & $\mathbf{+0.08}$ \\
 10.0 & 0.7989 & 8.11 & 33.47 & $+1.75$ \\
-30.0 (Old v6.0) & 0.6838 & 28.03 & 53.38 & $+21.66$ \\
+30.0 (Excluded) & 0.6838 & 28.03 & 53.38 & $+21.66$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -192,7 +203,21 @@ $\xi$ (kpc) & $S_8$ & RSD $\chi^2$ & Joint $\chi^2$ & $\Delta\chi^2$ \\
 
 Evaluating Decoupled-EFE ($f_{\rm coh}$) with zero free parameters at verified J2000 coordinates and 3D-deprojected NFW potentials across 16 spectroscopic cluster UDGs \cite{Gannon2024} (5 Coma, 4 Perseus, 1 Virgo, 6 blind 2025/2026 Hydra-I UDGs) shows that the FLRW $2.0\,R_{200}$ turnaround gauge resolves the Perseus over-prediction ($\chi^2=35.16\to 11.49$) and beats MOND+EFE in every cluster individually (combined $\chi^2=116.32$ vs.\ $162.69$, $\Delta\chi^2=+46.4$).
 
-Across all 10 Virgo globular-cluster-selected UDGs in Toloba et al.\ \cite{Toloba2023} (\texttt{virgo\_toloba2023\_10.csv}), Void v6.1 ($\chi^2=56.39$) beats MOND+EFE ($62.60$) and nails \texttt{VCC~1448} ($44.7$ vs.\ $48^{+16}_{-11}\;\mathrm{km\,s^{-1}}$). However, while small-$N$/ICGC velocity overlap flags \texttt{NGVSUDG-19} ($N=3$), \texttt{NGVSUDG-20} ($N=6$), and \texttt{VCC~811} ($N=6$), \texttt{NGVSUDG-11 / VLSB-B} ($N_{\rm GC,spec}=14$, 11 HST-resolved GCs, isolated foreground at $12.7\;\mathrm{Mpc}$, $R_e/r_t=0.18$) exhibits $\sigma_{\rm GC} = 45^{+14}_{-10}\;\mathrm{km\,s^{-1}}$ vs.\ $6.2\;\mathrm{km\,s^{-1}}$ ($+3.9\sigma$). Because \texttt{VCC~1287} shows $\sigma_{\rm GC}=39$ vs.\ stellar $\sigma_*=19\pm6\;\mathrm{km\,s^{-1}}$ (matching Void's $16.0\;\mathrm{km\,s^{-1}}$), direct IFU stellar spectroscopy ($\sigma_*$) of \texttt{VLSB-B} and \texttt{VCC~1017} ($+3.2\sigma$) is a decisive near-term falsification test for all MOND-family theories.
+Across all 10 Virgo globular-cluster-selected UDGs in Toloba et al.\ \cite{Toloba2023}, the FLRW turnaround model ($\chi^2=56.39$) beats MOND+EFE ($62.60$) and nails \texttt{VCC~1448} ($44.7$ vs.\ $48^{+16}_{-11}\;\mathrm{km\,s^{-1}}$). However, while small-$N$/ICGC velocity overlap flags \texttt{NGVSUDG-19} ($N=3$), \texttt{NGVSUDG-20} ($N=6$), and \texttt{VCC~811} ($N=6$), \texttt{NGVSUDG-11 / VLSB-B} ($N_{\rm GC,spec}=14$, 11 HST-resolved GCs, isolated foreground at $12.7\;\mathrm{Mpc}$, $R_e/r_t=0.18$) exhibits $\sigma_{\rm GC} = 45^{+14}_{-10}\;\mathrm{km\,s^{-1}}$ vs.\ $6.2\;\mathrm{km\,s^{-1}}$ ($+3.9\sigma$). Because \texttt{VCC~1287} shows $\sigma_{\rm GC}=39$ vs.\ stellar $\sigma_*=19\pm6\;\mathrm{km\,s^{-1}}$ (matching our model's $16.0\;\mathrm{km\,s^{-1}}$), direct IFU stellar spectroscopy ($\sigma_*$) of \texttt{VLSB-B} and \texttt{VCC~1017} ($+3.2\sigma$) is a decisive near-term falsification test for all MOND-family theories.
+
+\section{Physical Implications and Discussion}
+\label{sec:discussion}
+
+If the empirical successes reported in Sections~\ref{sec:static}--\ref{sec:udg} survive the upcoming Boltzmann and weak-lensing kill tests, they carry three sharp physical implications for how we conceptualize gravity and dark matter:
+
+\paragraph{1. Dark Matter as Two Continuous Phases of the Gravitational Vacuum.}
+In this architecture, the missing-mass problem is neither an undetected WIMP particle nor a rigid, single-scale modification of Newtonian gravity. Instead, the same stratified gravitational vacuum manifests differently according to local gravitational potential depth $x \equiv |\Phi|/c^2$. In shallow galactic basins ($x \ll x_0 \approx 2\times 10^{-5}$), the scalar tension field remains phase-coherent ($f_{\rm coh} \approx 1$), producing the exact, low-scatter galactic RAR directly from baryons. In deep cluster potentials ($x \gg x_0$) and on linear cosmological scales, the spatial phase decoheres ($f_{\rm coh} \to 0$), enhancing the effective cluster acceleration scale ($a_{\rm eff} \gg a_0$) while the temporal condensate $Q = A^\mu\nabla_\mu\phi$ behaves dynamically as a pressureless ($w \approx 0$), electromagnetically inert ($|\lambda_Q|\lesssim 1$), ballistic dark fluid that tracks collisionless galaxies cleanly through high-speed mergers.
+
+\paragraph{2. Why Both MOND and $\Lambda$CDM Have Been Half-Right.}
+This phase picture explains why two opposing paradigms have each scored decisive wins in different regimes for forty years. Static MOND accurately describes the shallow coherent vacuum basin of spiral galaxies but breaks down when extrapolated without decoherence into deep cluster wells or cluster UDGs (where universal EFE falsely quenches internal velocity dispersions). Conversely, $\Lambda$CDM's collisionless particle-halo picture successfully approximates the deep decohered cluster and linear cosmological regimes ($w\approx 0$, ballistic merger tracking, CMB acoustic peaks), but struggles to explain why galactic rotation curves appear tightly enslaved to baryonic geometry across five decades in surface brightness. The Co-Arising Scaling Law (Eq.~\ref{eq:coarising}) acts as the continuous, single-scale bridge connecting both asymptotic limits without ad-hoc screening patches in strong-field compact objects.
+
+\paragraph{3. Relational Vacuum Response and Effective-Theory Scope.}
+Conceptually, the term \emph{co-arising} reflects the relational principle (developed in the companion unified monograph \emph{Emptiness: Buddha's Void}) that vacuum inertia and coherence are not fixed, self-existent properties of isolated particles or rigid spacetime lattices (falsified in Sec.~\ref{sec:phase1}), but dependent field responses co-determined by ambient potential depth. At the same time, our empirical audits enforce strict physical humility: the electromagnetic coupling window is closed ($|\lambda_Q|\lesssim 1$), the dynamic healing length is tightly bounded ($\xi \le 2.0\;\mathrm{kpc}$), and the model remains a conservative effective field theory squarely inside the AeST/EMOND class—ultimately answerable to Euclid outskirts, compiled \texttt{CLASS\_AeST} polarization spectra, and Virgo stellar $\sigma_*$ spectroscopy.
 
 \section{Limitations and Falsifiable Predictions}
 \label{sec:conclusions}
@@ -202,7 +227,7 @@ Remaining open requirements are: (1) full compiled \texttt{CLASS\_AeST} $C_\ell^
 \item \textbf{Euclid/DESI Cluster Outskirts:} Match NFW to $\sim 1\%$ at $R_{200}$ ($1.01\times$), followed by a $+14\%$ ($1.14\times$) lensing excess at $3.0\,R_{500}$ ($\sim 3.7\;\mathrm{Mpc}$).
 \item \textbf{Virgo UDG $\sigma_*$ Tie-Breaker:} Direct stellar $\sigma_*$ in \texttt{VLSB-B} and \texttt{VCC~1017} must drop $\ge 2\times$ below $\sigma_{\rm GC}$ or falsify MOND-family models in these dwarfs.
 \item \textbf{Sub-15~kpc Merger Centroids:} High-resolution weak lensing of high-speed mergers must maintain galaxy--potential alignment to $\Delta x < 15\;\mathrm{kpc}$ ($\xi \le 2.0\;\mathrm{kpc}$).
-\item \textbf{Full \texttt{CLASS\_AeST} Polarization:} Running \texttt{buddhas\_void\_v61\_class\_aest.ini} ($\xi_{\rm cov}/\sqrt{\mathcal{K}_2}\le 3.3\;\mathrm{pc}$) must preserve Planck $C_\ell^{TT,TE,EE}$ within $0.5\%$ through $\ell=2000$.
+\item \textbf{Full \texttt{CLASS\_AeST} Polarization:} Integrating the locked covariant parameter set ($\xi_{\rm cov}/\sqrt{\mathcal{K}_2}\le 3.3\;\mathrm{pc}$) in \texttt{CLASS\_AeST} must preserve Planck $C_\ell^{TT,TE,EE}$ within $0.5\%$ through $\ell=2000$.
 \end{enumerate}
 
 \bibliographystyle{apsrev4-2}
