@@ -1,19 +1,22 @@
 {
   "metadata": {
-    "title": "Potential-Depth Decoherence and the Co-Arising Scaling Law in Relativistic Modified Gravity: Full-Covariance Bayesian Evidence, Blind REXCESS Cluster Validation, and Linear Cosmology Constraints",
+    "title": "Potential-Depth Decoherence and the Co-Arising Scaling Law in Relativistic Modified Gravity: Full-Covariance Bayesian Evidence, Blind Cluster Lensing Outskirts, and Full Relativistic Boltzmann CMB Constraints",
     "upload_type": "publication",
     "publication_type": "preprint",
-    "description": "This paper formulates and empirically audits a covariant metric-vector-scalar modified gravity model in the Aether-Scalar-Tensor / Extended MOND (AeST/EMOND) effective-theory class governed by a single rational quadratic response function — the Co-Arising Scaling Law — in dimensionless gravitational potential depth x = |Phi|/c^2: R(x) = R_0 [1 + (x/x_0)^2]^s (s = +1 or -1). In shallow galactic wells (x << x_0), the scalar tension field remains phase-coherent and reproduces the galactic Radial Acceleration Relation directly from baryons; in deep cluster wells (x >> x_0), spatial coherence decays while the effective acceleration scale rises and the temporal condensate behaves as a pressureless, electromagnetically inert dark fluid. Under a full 161x161 block covariance matrix across SPARC spirals, Lovisari groups, X-COP clusters, and CLASH cores, referencing potentials to the physical FLRW turnaround boundary (2 R_200) eliminates the un-truncated R_200 weak-lensing excess (1.01x), yields strong Bayesian evidence over Hydro-LCDM (ln B = +44.73), and predicts 31 unseen REXCESS clusters blindly with zero free parameters (0.0597-0.0823 dex RMS). Linear perturbation audits tighten the healing length to xi <= 2.0 kpc, passing 4/4 dissociative cluster mergers and a 20-point Planck + DESI DR1 2024 BAO + eBOSS RSD test (Delta chi^2 = +0.08), while identifying four decisive near-term falsification tests including a +14% Euclid/DESI cluster-outskirt lensing excess at 3 R_500 and an unresolved +3.9 sigma tension in the Virgo UDG VLSB-B.",
+    "description": "This paper formulates and empirically audits a covariant metric-vector-scalar modified gravity model in the Aether-Scalar-Tensor / Extended MOND (AeST/EMOND) effective-theory class governed by a single rational quadratic response function — the Co-Arising Scaling Law — in dimensionless gravitational potential depth x = |Phi|/c^2: R(x) = R_0 [1 + (x/x_0)^2]^s (s = +1 or -1). Under a full 161x161 block covariance matrix across SPARC spirals, Lovisari groups, X-COP clusters, and CLASH cores, referencing cluster potentials to the physical FLRW turnaround boundary (2 R_200) eliminates the un-truncated R_200 weak-lensing excess (1.01x) and yields strong Bayesian evidence over 4-parameter Hydro-LCDM (ln B = +44.73). Confronting the locked model with zero free parameters against two independent external cluster datasets passes both decisively: (i) 31 unseen REXCESS XMM-Newton clusters (0.0597-0.0823 dex RMS vs. MOND chi^2 = 141.6 and Hydro-LCDM 632.2), and (ii) the 13-bin Umetsu et al. (2016) 16-cluster CLASH stacked weak-lensing profile extending to 4.86 Mpc (3.58 R_500), where exact Abel projection collapses chi^2(13) from 451 (MOND) and 267 (un-truncated) to 16.91 (14.05 / 0.0531 dex RMS with splashback gas steepening), matching 2-parameter LCDM from baryons alone. A full conformal-Newtonian relativistic AeST Boltzmann solver confronted against all 215 official Planck 2018 binned TT+TE+EE spectra (ell = 48-2499) uncovers radiation-era Jeans suppression that tightens the dynamic healing length to xi <= 0.21 kpc (L_grad <= 0.35 pc, max|Delta TT| <= 0.22%, max|Delta EE| <= 0.41%, Delta chi^2 <= +1.61; 2-sigma ceiling 0.30 kpc / 0.50 pc), passing 4/4 dissociative cluster mergers and 20-point DESI DR1 BAO + eBOSS RSD while closing electromagnetic condensate coupling at |lambda_Q| <= 1 and transparently isolating Virgo UDG VLSB-B (+3.9 sigma) pending stellar spectroscopy.",
     "keywords": [
       "Modified gravity",
       "AeST",
       "EMOND",
       "Radial Acceleration Relation",
       "Galaxy clusters",
+      "Weak lensing",
+      "CLASH",
       "REXCESS",
-      "Ultra-diffuse galaxies",
-      "Cosmology",
+      "CMB Boltzmann",
+      "Planck 2018",
       "DESI BAO",
+      "Ultra-diffuse galaxies",
       "Dark matter"
     ],
     "references": [
@@ -27,6 +30,10 @@
       "Tian, Y., Umetsu, K., Ko, C.-M., Donahue, M., & Chiu, I.-N. (2020). The Radial Acceleration Relation in CLASH Galaxy Clusters. The Astrophysical Journal, 896, 70.",
       "Pratt, G. W., Croston, J. H., Arnaud, M., & Bohringer, H. (2009). Galaxy cluster X-ray luminosity scaling relations from a representative local sample (REXCESS). Astronomy & Astrophysics, 498, 361-378.",
       "Arnaud, M., Pratt, G. W., Piffaretti, R., Bohringer, H., Croston, J. H., & Pointecouteau, E. (2010). The universal galaxy cluster pressure profile from a representative sample of nearby systems (REXCESS) and the Y_SZ-M_500 relation. Astronomy & Astrophysics, 517, A92.",
+      "Umetsu, K., Zitrin, A., Gruen, D., Merten, J., Donahue, M., & Postman, M. (2016). CLASH: Joint Analysis of Strong-Lensing, Weak-Lensing Shear and Magnification Data for 20 Galaxy Clusters. The Astrophysical Journal, 821, 116.",
+      "Planck Collaboration, Aghanim, N., et al. (2020). Planck 2018 results. VI. Cosmological parameters. Astronomy & Astrophysics, 641, A6.",
+      "Seljak, U., & Zaldarriaga, M. (1996). A Line-of-Sight Integration Approach to Cosmic Microwave Background Anisotropies. The Astrophysical Journal, 469, 437-444.",
+      "Hlozek, R., Grin, D., Marsh, D. J. E., & Ferreira, P. G. (2015). A search for ultralight axions using precision cosmological data. Physical Review D, 91, 103512.",
       "DESI Collaboration, Adame, A. G., et al. (2024). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. arXiv:2404.03002.",
       "Alam, S., Aubert, M., Avila, S., et al. (2021). Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory. Physical Review D, 103, 083533.",
       "Gannon, J. S., Forbes, D. A., Romanowsky, A. J., Ferre-Mateu, A., Couch, W. J., & Brodie, J. P. (2024). A catalogue of ultra-diffuse galaxies with spectroscopic data. Monthly Notices of the Royal Astronomical Society, 527, 2114-2128.",
