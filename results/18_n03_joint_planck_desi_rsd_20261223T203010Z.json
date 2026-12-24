@@ -1,0 +1,253 @@
+{
+  "run_id": "18_n03_joint_planck_desi_rsd_20261223T203010Z",
+  "datasets": {
+    "planck_theta_star": "Planck 2018 (1 pt)",
+    "desi_dr1_bao": "DESI 2024 VI arXiv:2404.03002 Table 1 (12 pts, exact 2x2 cov)",
+    "rsd_fsig8": "6dFGS + MGS + BOSS DR12 + eBOSS DR16 Alam+21 Table 3 (7 pts)"
+  },
+  "background": {
+    "100_theta_star_pred": 1.03951,
+    "chi2_planck_theta": 27.894,
+    "chi2_desi_bao_12pts": 25.62,
+    "desi_bins": [
+      {
+        "label": "BGS",
+        "z": 0.3,
+        "obs_dv": 7.93,
+        "pred_dv": 8.182,
+        "chi2": 2.82
+      },
+      {
+        "label": "QSO",
+        "z": 1.49,
+        "obs_dv": 26.07,
+        "pred_dv": 26.058,
+        "chi2": 0.0
+      },
+      {
+        "label": "LRG1",
+        "z": 0.51,
+        "obs_dm": 13.62,
+        "pred_dm": 13.508,
+        "obs_dh": 20.98,
+        "pred_dh": 22.763,
+        "chi2": 9.45
+      },
+      {
+        "label": "LRG2",
+        "z": 0.71,
+        "obs_dm": 16.85,
+        "pred_dm": 17.793,
+        "obs_dh": 20.08,
+        "pred_dh": 20.146,
+        "chi2": 10.9
+      },
+      {
+        "label": "LRG+ELG",
+        "z": 0.93,
+        "obs_dm": 21.71,
+        "pred_dm": 21.942,
+        "obs_dh": 17.88,
+        "pred_dh": 17.637,
+        "chi2": 0.85
+      },
+      {
+        "label": "ELG2",
+        "z": 1.32,
+        "obs_dm": 27.79,
+        "pred_dm": 28.096,
+        "obs_dh": 13.82,
+        "pred_dh": 14.097,
+        "chi2": 1.11
+      },
+      {
+        "label": "Lya",
+        "z": 2.33,
+        "obs_dm": 39.71,
+        "pred_dm": 39.231,
+        "obs_dh": 8.52,
+        "pred_dh": 8.633,
+        "chi2": 0.49
+      }
+    ]
+  },
+  "xi_sweep": [
+    {
+      "xi_kpc": 0.0,
+      "sigma8_0": 0.8111,
+      "S8_0": 0.8295,
+      "S8_tension_DES_Y3_sig": 3.15,
+      "S8_tension_KiDS_sig": 2.94,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 6.33,
+      "chi2_joint_20pts": 59.85,
+      "fsig8_pred": {
+        "0.067": 0.4428,
+        "0.15": 0.4579,
+        "0.38": 0.4756,
+        "0.51": 0.4738,
+        "0.7": 0.4618,
+        "0.85": 0.4477,
+        "1.48": 0.3766
+      },
+      "dChi2_vs_LCDM": 0.0,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 0.5,
+      "sigma8_0": 0.8109,
+      "S8_0": 0.8293,
+      "S8_tension_DES_Y3_sig": 3.13,
+      "S8_tension_KiDS_sig": 2.93,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 6.34,
+      "chi2_joint_20pts": 59.85,
+      "fsig8_pred": {
+        "0.067": 0.4427,
+        "0.15": 0.4578,
+        "0.38": 0.4754,
+        "0.51": 0.4737,
+        "0.7": 0.4617,
+        "0.85": 0.4475,
+        "1.48": 0.3765
+      },
+      "dChi2_vs_LCDM": 0.0,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 1.0,
+      "sigma8_0": 0.8103,
+      "S8_0": 0.8287,
+      "S8_tension_DES_Y3_sig": 3.1,
+      "S8_tension_KiDS_sig": 2.9,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 6.36,
+      "chi2_joint_20pts": 59.87,
+      "fsig8_pred": {
+        "0.067": 0.4424,
+        "0.15": 0.4575,
+        "0.38": 0.4751,
+        "0.51": 0.4733,
+        "0.7": 0.4614,
+        "0.85": 0.4472,
+        "1.48": 0.3763
+      },
+      "dChi2_vs_LCDM": 0.02,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 2.0,
+      "sigma8_0": 0.8084,
+      "S8_0": 0.8268,
+      "S8_tension_DES_Y3_sig": 2.99,
+      "S8_tension_KiDS_sig": 2.82,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 6.41,
+      "chi2_joint_20pts": 59.93,
+      "fsig8_pred": {
+        "0.067": 0.4413,
+        "0.15": 0.4564,
+        "0.38": 0.474,
+        "0.51": 0.4722,
+        "0.7": 0.4603,
+        "0.85": 0.4462,
+        "1.48": 0.3754
+      },
+      "dChi2_vs_LCDM": 0.08,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 3.0,
+      "sigma8_0": 0.806,
+      "S8_0": 0.8243,
+      "S8_tension_DES_Y3_sig": 2.84,
+      "S8_tension_KiDS_sig": 2.72,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 6.49,
+      "chi2_joint_20pts": 60.01,
+      "fsig8_pred": {
+        "0.067": 0.44,
+        "0.15": 0.455,
+        "0.38": 0.4726,
+        "0.51": 0.4708,
+        "0.7": 0.4589,
+        "0.85": 0.4448,
+        "1.48": 0.3743
+      },
+      "dChi2_vs_LCDM": 0.16,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 5.0,
+      "sigma8_0": 0.7999,
+      "S8_0": 0.818,
+      "S8_tension_DES_Y3_sig": 2.47,
+      "S8_tension_KiDS_sig": 2.46,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 6.74,
+      "chi2_joint_20pts": 60.26,
+      "fsig8_pred": {
+        "0.067": 0.4367,
+        "0.15": 0.4516,
+        "0.38": 0.469,
+        "0.51": 0.4673,
+        "0.7": 0.4555,
+        "0.85": 0.4415,
+        "1.48": 0.3714
+      },
+      "dChi2_vs_LCDM": 0.41,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 10.0,
+      "sigma8_0": 0.7794,
+      "S8_0": 0.7971,
+      "S8_tension_DES_Y3_sig": 1.24,
+      "S8_tension_KiDS_sig": 1.59,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 8.04,
+      "chi2_joint_20pts": 61.55,
+      "fsig8_pred": {
+        "0.067": 0.4255,
+        "0.15": 0.44,
+        "0.38": 0.457,
+        "0.51": 0.4553,
+        "0.7": 0.4438,
+        "0.85": 0.4302,
+        "1.48": 0.3619
+      },
+      "dChi2_vs_LCDM": 1.7,
+      "status": "PASS"
+    },
+    {
+      "xi_kpc": 30.0,
+      "sigma8_0": 0.6673,
+      "S8_0": 0.6824,
+      "S8_tension_DES_Y3_sig": -5.5,
+      "S8_tension_KiDS_sig": -3.19,
+      "chi2_planck_theta": 27.894,
+      "chi2_desi_bao": 25.62,
+      "chi2_rsd_7pts": 27.79,
+      "chi2_joint_20pts": 81.31,
+      "fsig8_pred": {
+        "0.067": 0.3643,
+        "0.15": 0.3767,
+        "0.38": 0.3912,
+        "0.51": 0.3898,
+        "0.7": 0.3799,
+        "0.85": 0.3683,
+        "1.48": 0.3099
+      },
+      "dChi2_vs_LCDM": 21.46,
+      "status": "KILLED"
+    }
+  ],
+  "class_aest_ini": "/mnt/shared/Documents/code/research/data/reproducibility/buddhas_void_v61_class_aest.ini"
+}

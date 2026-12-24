@@ -1,0 +1,69 @@
+{
+  "run_id": "06_bullet_ssfm_20261223T193336Z",
+  "grid": {
+    "N": 512,
+    "L_kpc": 4000.0,
+    "dx_kpc": 7.81,
+    "dt_Myr": 0.5,
+    "t_start_Myr": -100.0,
+    "t_end_Myr": 150.0
+  },
+  "incoherent_sweep": [
+    {
+      "peak_offset_kpc": 38.24,
+      "core_retention": 0.979,
+      "relative_peak_amplitude": 4.131,
+      "xi_kpc": 2.0,
+      "norm_drift": 3.3e-12,
+      "passes_15kpc_bound": false
+    },
+    {
+      "peak_offset_kpc": 100.85,
+      "core_retention": 0.775,
+      "relative_peak_amplitude": 1.134,
+      "xi_kpc": 10.0,
+      "norm_drift": 1.82e-12,
+      "passes_15kpc_bound": false
+    },
+    {
+      "peak_offset_kpc": 59.25,
+      "core_retention": 0.292,
+      "relative_peak_amplitude": 0.274,
+      "xi_kpc": 30.0,
+      "norm_drift": 2.48e-12,
+      "passes_15kpc_bound": false
+    },
+    {
+      "peak_offset_kpc": 407.76,
+      "core_retention": 0.283,
+      "relative_peak_amplitude": 0.381,
+      "xi_kpc": 80.0,
+      "norm_drift": 2.62e-12,
+      "passes_15kpc_bound": false
+    },
+    {
+      "peak_offset_kpc": 186.57,
+      "core_retention": 0.385,
+      "relative_peak_amplitude": 0.444,
+      "xi_kpc": 150.0,
+      "norm_drift": 2.59e-12,
+      "passes_15kpc_bound": false
+    }
+  ],
+  "coherent_control": [
+    {
+      "peak_offset_kpc": 97.2,
+      "core_retention": 1.184,
+      "relative_peak_amplitude": 2.943,
+      "xi_kpc": 30.0,
+      "max_interference_amplification": 1.872
+    },
+    {
+      "peak_offset_kpc": 215.9,
+      "core_retention": 0.96,
+      "relative_peak_amplitude": 2.724,
+      "xi_kpc": 80.0,
+      "max_interference_amplification": 1.994
+    }
+  ]
+}

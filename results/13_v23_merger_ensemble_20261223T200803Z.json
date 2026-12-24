@@ -1,0 +1,89 @@
+{
+  "run_id": "13_v23_merger_ensemble_20261223T200803Z",
+  "mergers": [
+    {
+      "cluster": "Bullet Cluster (1E 0657-56)",
+      "v_rel_kms": 3500.0,
+      "t_post_myr": 150.0,
+      "obs_bound_kpc": 15.0,
+      "source": "Clowe+06, Bradac+06, JWST Cha+25",
+      "v61_xi_2kpc": {
+        "xi_kpc": 2.0,
+        "offset_kpc": 0.0,
+        "core_retention": 0.979,
+        "norm_drift": 1.42e-12,
+        "passes_obs_bound": true
+      },
+      "v60_xi_80kpc": {
+        "xi_kpc": 80.0,
+        "offset_kpc": 2.22,
+        "core_retention": 0.808,
+        "norm_drift": 1.5e-12,
+        "passes_obs_bound": true
+      }
+    },
+    {
+      "cluster": "El Gordo (ACT-CL J0102-4915)",
+      "v_rel_kms": 2600.0,
+      "t_post_myr": 300.0,
+      "obs_bound_kpc": 15.0,
+      "source": "Jee+14, Kim+21, JWST PEARLS Frye+23 (5-9 kpc)",
+      "v61_xi_2kpc": {
+        "xi_kpc": 2.0,
+        "offset_kpc": 0.11,
+        "core_retention": 1.005,
+        "norm_drift": 2.61e-12,
+        "passes_obs_bound": true
+      },
+      "v60_xi_80kpc": {
+        "xi_kpc": 80.0,
+        "offset_kpc": 12.47,
+        "core_retention": 0.964,
+        "norm_drift": 2.54e-12,
+        "passes_obs_bound": true
+      }
+    },
+    {
+      "cluster": "Baby Bullet (MACS J0025.4-1222)",
+      "v_rel_kms": 2000.0,
+      "t_post_myr": 250.0,
+      "obs_bound_kpc": 20.0,
+      "source": "Bradac+08",
+      "v61_xi_2kpc": {
+        "xi_kpc": 2.0,
+        "offset_kpc": 10.28,
+        "core_retention": 1.011,
+        "norm_drift": 2.27e-12,
+        "passes_obs_bound": true
+      },
+      "v60_xi_80kpc": {
+        "xi_kpc": 80.0,
+        "offset_kpc": 15.44,
+        "core_retention": 0.993,
+        "norm_drift": 2.18e-12,
+        "passes_obs_bound": true
+      }
+    },
+    {
+      "cluster": "Musket Ball (DLSCL J0916.2+2951)",
+      "v_rel_kms": 1800.0,
+      "t_post_myr": 700.0,
+      "obs_bound_kpc": 30.0,
+      "source": "Dawson+12 (old 700 Myr post-merger)",
+      "v61_xi_2kpc": {
+        "xi_kpc": 2.0,
+        "offset_kpc": 0.01,
+        "core_retention": 1.003,
+        "norm_drift": 5.04e-12,
+        "passes_obs_bound": true
+      },
+      "v60_xi_80kpc": {
+        "xi_kpc": 80.0,
+        "offset_kpc": 9.7,
+        "core_retention": 0.997,
+        "norm_drift": 5.2e-12,
+        "passes_obs_bound": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "run_id": "10_udg_turnaround_xcheck_20261223T195053Z",
+  "summary": {
+    "clusters_16_raw": {
+      "N": 16,
+      "sys_floor": 0.0,
+      "models": {
+        "mond_efe": {
+          "chi2": 162.69,
+          "red_chi2": 10.17,
+          "med_abs_z": 2.31,
+          "dChi2_vs_mond": 0.0
+        },
+        "mond_iso": {
+          "chi2": 108.36,
+          "red_chi2": 6.77,
+          "med_abs_z": 0.96,
+          "dChi2_vs_mond": 54.32
+        },
+        "void_untrunc_v6": {
+          "chi2": 108.17,
+          "red_chi2": 6.76,
+          "med_abs_z": 1.26,
+          "dChi2_vs_mond": 54.51
+        },
+        "void_turnaround_2R200": {
+          "chi2": 116.32,
+          "red_chi2": 7.27,
+          "med_abs_z": 1.55,
+          "dChi2_vs_mond": 46.37
+        },
+        "void_ta_decoupled_a0": {
+          "chi2": 134.21,
+          "red_chi2": 8.39,
+          "med_abs_z": 1.7,
+          "dChi2_vs_mond": 28.47
+        }
+      }
+    },
+    "clusters_16_sys3": {
+      "N": 16,
+      "sys_floor": 3.0,
+      "models": {
+        "mond_efe": {
+          "chi2": 109.0,
+          "red_chi2": 6.81,
+          "med_abs_z": 1.64,
+          "dChi2_vs_mond": 0.0
+        },
+        "mond_iso": {
+          "chi2": 68.35,
+          "red_chi2": 4.27,
+          "med_abs_z": 0.81,
+          "dChi2_vs_mond": 40.65
+        },
+        "void_untrunc_v6": {
+          "chi2": 73.61,
+          "red_chi2": 4.6,
+          "med_abs_z": 1.14,
+          "dChi2_vs_mond": 35.39
+        },
+        "void_turnaround_2R200": {
+          "chi2": 81.41,
+          "red_chi2": 5.09,
+          "med_abs_z": 1.36,
+          "dChi2_vs_mond": 27.59
+        },
+        "void_ta_decoupled_a0": {
+          "chi2": 93.16,
+          "red_chi2": 5.82,
+          "med_abs_z": 1.52,
+          "dChi2_vs_mond": 15.84
+        }
+      }
+    },
+    "coma_5_raw": {
+      "N": 5,
+      "sys_floor": 0.0,
+      "models": {
+        "mond_efe": {
+          "chi2": 91.2,
+          "red_chi2": 18.24,
+          "med_abs_z": 2.85,
+          "dChi2_vs_mond": 0.0
+        },
+        "mond_iso": {
+          "chi2": 12.29,
+          "red_chi2": 2.46,
+          "med_abs_z": 0.83,
+          "dChi2_vs_mond": 78.92
+        },
+        "void_untrunc_v6": {
+          "chi2": 19.92,
+          "red_chi2": 3.98,
+          "med_abs_z": 1.1,
+          "dChi2_vs_mond": 71.28
+        },
+        "void_turnaround_2R200": {
+          "chi2": 50.53,
+          "red_chi2": 10.11,
+          "med_abs_z": 1.57,
+          "dChi2_vs_mond": 40.67
+        },
+        "void_ta_decoupled_a0": {
+          "chi2": 70.84,
+          "red_chi2": 14.17,
+          "med_abs_z": 2.41,
+          "dChi2_vs_mond": 20.36
+        }
+      }
+    },
+    "perseus_4_raw": {
+      "N": 4,
+      "sys_floor": 0.0,
+      "models": {
+        "mond_efe": {
+          "chi2": 11.73,
+          "red_chi2": 2.93,
+          "med_abs_z": 1.41,
+          "dChi2_vs_mond": 0.0
+        },
+        "mond_iso": {
+          "chi2": 54.89,
+          "red_chi2": 13.72,
+          "med_abs_z": 3.63,
+          "dChi2_vs_mond": -43.15
+        },
+        "void_untrunc_v6": {
+          "chi2": 35.16,
+          "red_chi2": 8.79,
+          "med_abs_z": 3.05,
+          "dChi2_vs_mond": -23.42
+        },
+        "void_turnaround_2R200": {
+          "chi2": 11.49,
+          "red_chi2": 2.87,
+          "med_abs_z": 1.22,
+          "dChi2_vs_mond": 0.24
+        },
+        "void_ta_decoupled_a0": {
+          "chi2": 6.28,
+          "red_chi2": 1.57,
+          "med_abs_z": 1.2,
+          "dChi2_vs_mond": 5.45
+        }
+      }
+    },
+    "hydra_6_raw": {
+      "N": 6,
+      "sys_floor": 0.0,
+      "models": {
+        "mond_efe": {
+          "chi2": 56.64,
+          "red_chi2": 9.44,
+          "med_abs_z": 1.76,
+          "dChi2_vs_mond": 0.0
+        },
+        "mond_iso": {
+          "chi2": 41.08,
+          "red_chi2": 6.85,
+          "med_abs_z": 1.25,
+          "dChi2_vs_mond": 15.55
+        },
+        "void_untrunc_v6": {
+          "chi2": 52.1,
+          "red_chi2": 8.68,
+          "med_abs_z": 1.87,
+          "dChi2_vs_mond": 4.54
+        },
+        "void_turnaround_2R200": {
+          "chi2": 52.68,
+          "red_chi2": 8.78,
+          "med_abs_z": 1.81,
+          "dChi2_vs_mond": 3.95
+        },
+        "void_ta_decoupled_a0": {
+          "chi2": 54.69,
+          "red_chi2": 9.12,
+          "med_abs_z": 1.7,
+          "dChi2_vs_mond": 1.94
+        }
+      }
+    }
+  },
+  "galaxies": [
+    {
+      "name": "DF 44",
+      "host": "Coma",
+      "sigma_obs": 33.0,
+      "sigma_err": 3.0,
+      "phi_bg_1e5": 1.81,
+      "f_coh_ta": 0.543,
+      "pred": {
+        "mond_efe": 10.37,
+        "mond_iso": 23.2,
+        "void_untrunc_v6": 20.68,
+        "void_turnaround_2R200": 13.27,
+        "void_ta_decoupled_a0": 11.68
+      }
+    },
+    {
+      "name": "DFX1",
+      "host": "Coma",
+      "sigma_obs": 30.0,
+      "sigma_err": 7.0,
+      "phi_bg_1e5": 2.4,
+      "f_coh_ta": 0.417,
+      "pred": {
+        "mond_efe": 12.24,
+        "mond_iso": 24.17,
+        "void_untrunc_v6": 25.69,
+        "void_turnaround_2R200": 17.4,
+        "void_ta_decoupled_a0": 14.46
+      }
+    },
+    {
+      "name": "Hydra-I UDG 1",
+      "host": "Hydra-I",
+      "sigma_obs": 23.0,
+      "sigma_err": 6.0,
+      "phi_bg_1e5": 1.32,
+      "f_coh_ta": 0.677,
+      "pred": {
+        "mond_efe": 12.0,
+        "mond_iso": 20.68,
+        "void_untrunc_v6": 15.04,
+        "void_turnaround_2R200": 13.86,
+        "void_ta_decoupled_a0": 12.87
+      }
+    },
+    {
+      "name": "Hydra-I UDG 11",
+      "host": "Hydra-I",
+      "sigma_obs": 20.0,
+      "sigma_err": 8.0,
+      "phi_bg_1e5": 1.44,
+      "f_coh_ta": 0.64,
+      "pred": {
+        "mond_efe": 10.87,
+        "mond_iso": 19.61,
+        "void_untrunc_v6": 13.82,
+        "void_turnaround_2R200": 12.8,
+        "void_ta_decoupled_a0": 11.76
+      }
+    },
+    {
+      "name": "Hydra-I UDG 12",
+      "host": "Hydra-I",
+      "sigma_obs": 38.0,
+      "sigma_err": 9.0,
+      "phi_bg_1e5": 1.44,
+      "f_coh_ta": 0.64,
+      "pred": {
+        "mond_efe": 10.3,
+        "mond_iso": 18.99,
+        "void_untrunc_v6": 13.1,
+        "void_turnaround_2R200": 12.13,
+        "void_ta_decoupled_a0": 11.14
+      }
+    },
+    {
+      "name": "Hydra-I UDG 4",
+      "host": "Hydra-I",
+      "sigma_obs": 13.0,
+      "sigma_err": 6.0,
+      "phi_bg_1e5": 1.6,
+      "f_coh_ta": 0.596,
+      "pred": {
+        "mond_efe": 21.3,
+        "mond_iso": 32.04,
+        "void_untrunc_v6": 27.44,
+        "void_turnaround_2R200": 25.63,
+        "void_ta_decoupled_a0": 23.25
+      }
+    },
+    {
+      "name": "Hydra-I UDG 7",
+      "host": "Hydra-I",
+      "sigma_obs": 61.0,
+      "sigma_err": 9.0,
+      "phi_bg_1e5": 2.28,
+      "f_coh_ta": 0.438,
+      "pred": {
+        "mond_efe": 5.7,
+        "mond_iso": 14.8,
+        "void_untrunc_v6": 7.86,
+        "void_turnaround_2R200": 7.57,
+        "void_ta_decoupled_a0": 6.49
+      }
+    },
+    {
+      "name": "Hydra-I UDG 9",
+      "host": "Hydra-I",
+      "sigma_obs": 21.0,
+      "sigma_err": 7.0,
+      "phi_bg_1e5": 2.2,
+      "f_coh_ta": 0.454,
+      "pred": {
+        "mond_efe": 9.22,
+        "mond_iso": 22.56,
+        "void_untrunc_v6": 12.62,
+        "void_turnaround_2R200": 12.1,
+        "void_ta_decoupled_a0": 10.45
+      }
+    },
+    {
+      "name": "J130026.26+272735.2",
+      "host": "Coma",
+      "sigma_obs": 19.0,
+      "sigma_err": 5.0,
+      "phi_bg_1e5": 3.71,
+      "f_coh_ta": 0.245,
+      "pred": {
+        "mond_efe": 7.45,
+        "mond_iso": 19.7,
+        "void_untrunc_v6": 17.52,
+        "void_turnaround_2R200": 13.11,
+        "void_ta_decoupled_a0": 9.68
+      }
+    },
+    {
+      "name": "PUDG_R15",
+      "host": "Perseus",
+      "sigma_obs": 10.0,
+      "sigma_err": 4.0,
+      "phi_bg_1e5": 2.35,
+      "f_coh_ta": 0.425,
+      "pred": {
+        "mond_efe": 12.02,
+        "mond_iso": 22.73,
+        "void_untrunc_v6": 20.55,
+        "void_turnaround_2R200": 16.75,
+        "void_ta_decoupled_a0": 14.06
+      }
+    },
+    {
+      "name": "PUDG_R16",
+      "host": "Perseus",
+      "sigma_obs": 12.0,
+      "sigma_err": 3.0,
+      "phi_bg_1e5": 3.13,
+      "f_coh_ta": 0.306,
+      "pred": {
+        "mond_efe": 12.97,
+        "mond_iso": 27.63,
+        "void_untrunc_v6": 23.87,
+        "void_turnaround_2R200": 20.41,
+        "void_ta_decoupled_a0": 15.97
+      }
+    },
+    {
+      "name": "PUDG_R84",
+      "host": "Perseus",
+      "sigma_obs": 19.0,
+      "sigma_err": 3.0,
+      "phi_bg_1e5": 2.64,
+      "f_coh_ta": 0.376,
+      "pred": {
+        "mond_efe": 12.08,
+        "mond_iso": 21.95,
+        "void_untrunc_v6": 21.2,
+        "void_turnaround_2R200": 17.61,
+        "void_ta_decoupled_a0": 14.4
+      }
+    },
+    {
+      "name": "PUDG_S74",
+      "host": "Perseus",
+      "sigma_obs": 22.0,
+      "sigma_err": 2.0,
+      "phi_bg_1e5": 2.28,
+      "f_coh_ta": 0.438,
+      "pred": {
+        "mond_efe": 17.08,
+        "mond_iso": 30.16,
+        "void_untrunc_v6": 28.93,
+        "void_turnaround_2R200": 23.51,
+        "void_ta_decoupled_a0": 19.86
+      }
+    },
+    {
+      "name": "VCC 1287",
+      "host": "Virgo",
+      "sigma_obs": 19.0,
+      "sigma_err": 6.0,
+      "phi_bg_1e5": 2.24,
+      "f_coh_ta": 0.448,
+      "pred": {
+        "mond_efe": 8.41,
+        "mond_iso": 20.98,
+        "void_untrunc_v6": 13.0,
+        "void_turnaround_2R200": 11.39,
+        "void_ta_decoupled_a0": 9.7
+      }
+    },
+    {
+      "name": "Yagi275",
+      "host": "Coma",
+      "sigma_obs": 23.0,
+      "sigma_err": 6.0,
+      "phi_bg_1e5": 5.93,
+      "f_coh_ta": 0.123,
+      "pred": {
+        "mond_efe": 5.91,
+        "mond_iso": 17.33,
+        "void_untrunc_v6": 15.96,
+        "void_turnaround_2R200": 13.57,
+        "void_ta_decoupled_a0": 8.53
+      }
+    },
+    {
+      "name": "Yagi358",
+      "host": "Coma",
+      "sigma_obs": 19.0,
+      "sigma_err": 3.0,
+      "phi_bg_1e5": 7.65,
+      "f_coh_ta": 0.081,
+      "pred": {
+        "mond_efe": 7.61,
+        "mond_iso": 19.27,
+        "void_untrunc_v6": 22.3,
+        "void_turnaround_2R200": 20.28,
+        "void_ta_decoupled_a0": 11.58
+      }
+    }
+  ]
+}

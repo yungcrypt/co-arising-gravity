@@ -1,0 +1,603 @@
+{
+  "run_id": "14_v22b_blind_virgo_gc_20261223T201246Z",
+  "N_blind_virgo": 8,
+  "radii": {
+    "inner_0.30Mpc": {
+      "r_3d_mpc": 0.3,
+      "phi_bg_1e5": 3.11,
+      "f_coh_v61": 0.309,
+      "summary": {
+        "newton": {
+          "chi2": 61.79,
+          "red_chi2": 7.72,
+          "dChi2_vs_mond_efe": -2.31,
+          "med_abs_z": 2.8
+        },
+        "mond_efe": {
+          "chi2": 59.48,
+          "red_chi2": 7.43,
+          "dChi2_vs_mond_efe": 0.0,
+          "med_abs_z": 2.74
+        },
+        "mond_iso": {
+          "chi2": 40.15,
+          "red_chi2": 5.02,
+          "dChi2_vs_mond_efe": 19.32,
+          "med_abs_z": 2.24
+        },
+        "void_v60_untrunc": {
+          "chi2": 52.39,
+          "red_chi2": 6.55,
+          "dChi2_vs_mond_efe": 7.08,
+          "med_abs_z": 2.56
+        },
+        "void_v61_turnaround": {
+          "chi2": 53.74,
+          "red_chi2": 6.72,
+          "dChi2_vs_mond_efe": 5.74,
+          "med_abs_z": 2.6
+        }
+      },
+      "galaxies": [
+        {
+          "name": "NGVSUDG-19",
+          "gc_sigma": 61.0,
+          "err_up": 47.0,
+          "err_dn": 23.0,
+          "pred": {
+            "newton": 4.52,
+            "mond_efe": 5.64,
+            "mond_iso": 15.64,
+            "void_v60_untrunc": 9.44,
+            "void_v61_turnaround": 8.67
+          },
+          "chi2": {
+            "newton": 6.03,
+            "mond_efe": 5.79,
+            "mond_iso": 3.89,
+            "void_v60_untrunc": 5.03,
+            "void_v61_turnaround": 5.18
+          }
+        },
+        {
+          "name": "NGVSUDG-20",
+          "gc_sigma": 89.0,
+          "err_up": 42.0,
+          "err_dn": 27.0,
+          "pred": {
+            "newton": 1.64,
+            "mond_efe": 2.04,
+            "mond_iso": 10.42,
+            "void_v60_untrunc": 3.42,
+            "void_v61_turnaround": 3.14
+          },
+          "chi2": {
+            "newton": 10.47,
+            "mond_efe": 10.37,
+            "mond_iso": 8.47,
+            "void_v60_untrunc": 10.05,
+            "void_v61_turnaround": 10.11
+          }
+        },
+        {
+          "name": "VCC 1017",
+          "gc_sigma": 83.0,
+          "err_up": 33.0,
+          "err_dn": 22.0,
+          "pred": {
+            "newton": 7.48,
+            "mond_efe": 9.35,
+            "mond_iso": 23.94,
+            "void_v60_untrunc": 15.64,
+            "void_v61_turnaround": 14.36
+          },
+          "chi2": {
+            "newton": 11.78,
+            "mond_efe": 11.21,
+            "mond_iso": 7.21,
+            "void_v60_untrunc": 9.38,
+            "void_v61_turnaround": 9.73
+          }
+        },
+        {
+          "name": "VCC 1052",
+          "gc_sigma": 6.0,
+          "err_up": 11.0,
+          "err_dn": 4.0,
+          "pred": {
+            "newton": 6.27,
+            "mond_efe": 7.84,
+            "mond_iso": 21.19,
+            "void_v60_untrunc": 13.11,
+            "void_v61_turnaround": 12.04
+          },
+          "chi2": {
+            "newton": 0.0,
+            "mond_efe": 0.03,
+            "mond_iso": 1.91,
+            "void_v60_untrunc": 0.42,
+            "void_v61_turnaround": 0.3
+          }
+        },
+        {
+          "name": "VCC 615",
+          "gc_sigma": 36.0,
+          "err_up": 22.0,
+          "err_dn": 18.0,
+          "pred": {
+            "newton": 4.77,
+            "mond_efe": 5.96,
+            "mond_iso": 16.3,
+            "void_v60_untrunc": 9.97,
+            "void_v61_turnaround": 9.16
+          },
+          "chi2": {
+            "newton": 3.01,
+            "mond_efe": 2.79,
+            "mond_iso": 1.2,
+            "void_v60_untrunc": 2.09,
+            "void_v61_turnaround": 2.22
+          }
+        },
+        {
+          "name": "VCC 811",
+          "gc_sigma": 64.0,
+          "err_up": 33.0,
+          "err_dn": 19.0,
+          "pred": {
+            "newton": 4.39,
+            "mond_efe": 5.49,
+            "mond_iso": 16.25,
+            "void_v60_untrunc": 9.19,
+            "void_v61_turnaround": 8.44
+          },
+          "chi2": {
+            "newton": 9.84,
+            "mond_efe": 9.48,
+            "mond_iso": 6.32,
+            "void_v60_untrunc": 8.32,
+            "void_v61_turnaround": 8.55
+          }
+        },
+        {
+          "name": "VLSB-B",
+          "gc_sigma": 45.0,
+          "err_up": 14.0,
+          "err_dn": 10.0,
+          "pred": {
+            "newton": 2.88,
+            "mond_efe": 3.6,
+            "mond_iso": 11.99,
+            "void_v60_untrunc": 6.02,
+            "void_v61_turnaround": 5.53
+          },
+          "chi2": {
+            "newton": 17.74,
+            "mond_efe": 17.14,
+            "mond_iso": 10.9,
+            "void_v60_untrunc": 15.19,
+            "void_v61_turnaround": 15.58
+          }
+        },
+        {
+          "name": "VLSB-D",
+          "gc_sigma": 12.0,
+          "err_up": 6.0,
+          "err_dn": 6.0,
+          "pred": {
+            "newton": 1.76,
+            "mond_efe": 2.2,
+            "mond_iso": 15.1,
+            "void_v60_untrunc": 3.68,
+            "void_v61_turnaround": 3.38
+          },
+          "chi2": {
+            "newton": 2.91,
+            "mond_efe": 2.67,
+            "mond_iso": 0.27,
+            "void_v60_untrunc": 1.92,
+            "void_v61_turnaround": 2.06
+          }
+        }
+      ]
+    },
+    "median_0.60Mpc": {
+      "r_3d_mpc": 0.6,
+      "phi_bg_1e5": 2.14,
+      "f_coh_v61": 0.467,
+      "summary": {
+        "newton": {
+          "chi2": 61.79,
+          "red_chi2": 7.72,
+          "dChi2_vs_mond_efe": -3.36,
+          "med_abs_z": 2.8
+        },
+        "mond_efe": {
+          "chi2": 58.43,
+          "red_chi2": 7.3,
+          "dChi2_vs_mond_efe": 0.0,
+          "med_abs_z": 2.72
+        },
+        "mond_iso": {
+          "chi2": 40.15,
+          "red_chi2": 5.02,
+          "dChi2_vs_mond_efe": 18.28,
+          "med_abs_z": 2.24
+        },
+        "void_v60_untrunc": {
+          "chi2": 52.4,
+          "red_chi2": 6.55,
+          "dChi2_vs_mond_efe": 6.04,
+          "med_abs_z": 2.56
+        },
+        "void_v61_turnaround": {
+          "chi2": 54.54,
+          "red_chi2": 6.82,
+          "dChi2_vs_mond_efe": 3.89,
+          "med_abs_z": 2.62
+        }
+      },
+      "galaxies": [
+        {
+          "name": "NGVSUDG-19",
+          "gc_sigma": 61.0,
+          "err_up": 47.0,
+          "err_dn": 23.0,
+          "pred": {
+            "newton": 4.52,
+            "mond_efe": 6.17,
+            "mond_iso": 15.64,
+            "void_v60_untrunc": 9.44,
+            "void_v61_turnaround": 8.22
+          },
+          "chi2": {
+            "newton": 6.03,
+            "mond_efe": 5.68,
+            "mond_iso": 3.89,
+            "void_v60_untrunc": 5.03,
+            "void_v61_turnaround": 5.27
+          }
+        },
+        {
+          "name": "NGVSUDG-20",
+          "gc_sigma": 89.0,
+          "err_up": 42.0,
+          "err_dn": 27.0,
+          "pred": {
+            "newton": 1.64,
+            "mond_efe": 2.23,
+            "mond_iso": 10.42,
+            "void_v60_untrunc": 3.42,
+            "void_v61_turnaround": 2.98
+          },
+          "chi2": {
+            "newton": 10.47,
+            "mond_efe": 10.33,
+            "mond_iso": 8.47,
+            "void_v60_untrunc": 10.05,
+            "void_v61_turnaround": 10.15
+          }
+        },
+        {
+          "name": "VCC 1017",
+          "gc_sigma": 83.0,
+          "err_up": 33.0,
+          "err_dn": 22.0,
+          "pred": {
+            "newton": 7.48,
+            "mond_efe": 10.22,
+            "mond_iso": 23.94,
+            "void_v60_untrunc": 15.63,
+            "void_v61_turnaround": 13.62
+          },
+          "chi2": {
+            "newton": 11.78,
+            "mond_efe": 10.94,
+            "mond_iso": 7.21,
+            "void_v60_untrunc": 9.38,
+            "void_v61_turnaround": 9.94
+          }
+        },
+        {
+          "name": "VCC 1052",
+          "gc_sigma": 6.0,
+          "err_up": 11.0,
+          "err_dn": 4.0,
+          "pred": {
+            "newton": 6.27,
+            "mond_efe": 8.57,
+            "mond_iso": 21.19,
+            "void_v60_untrunc": 13.11,
+            "void_v61_turnaround": 11.42
+          },
+          "chi2": {
+            "newton": 0.0,
+            "mond_efe": 0.05,
+            "mond_iso": 1.91,
+            "void_v60_untrunc": 0.42,
+            "void_v61_turnaround": 0.24
+          }
+        },
+        {
+          "name": "VCC 615",
+          "gc_sigma": 36.0,
+          "err_up": 22.0,
+          "err_dn": 18.0,
+          "pred": {
+            "newton": 4.77,
+            "mond_efe": 6.51,
+            "mond_iso": 16.3,
+            "void_v60_untrunc": 9.97,
+            "void_v61_turnaround": 8.69
+          },
+          "chi2": {
+            "newton": 3.01,
+            "mond_efe": 2.68,
+            "mond_iso": 1.2,
+            "void_v60_untrunc": 2.09,
+            "void_v61_turnaround": 2.3
+          }
+        },
+        {
+          "name": "VCC 811",
+          "gc_sigma": 64.0,
+          "err_up": 33.0,
+          "err_dn": 19.0,
+          "pred": {
+            "newton": 4.39,
+            "mond_efe": 6.0,
+            "mond_iso": 16.25,
+            "void_v60_untrunc": 9.18,
+            "void_v61_turnaround": 8.0
+          },
+          "chi2": {
+            "newton": 9.84,
+            "mond_efe": 9.32,
+            "mond_iso": 6.32,
+            "void_v60_untrunc": 8.32,
+            "void_v61_turnaround": 8.69
+          }
+        },
+        {
+          "name": "VLSB-B",
+          "gc_sigma": 45.0,
+          "err_up": 14.0,
+          "err_dn": 10.0,
+          "pred": {
+            "newton": 2.88,
+            "mond_efe": 3.93,
+            "mond_iso": 11.99,
+            "void_v60_untrunc": 6.02,
+            "void_v61_turnaround": 5.25
+          },
+          "chi2": {
+            "newton": 17.74,
+            "mond_efe": 16.86,
+            "mond_iso": 10.9,
+            "void_v60_untrunc": 15.19,
+            "void_v61_turnaround": 15.8
+          }
+        },
+        {
+          "name": "VLSB-D",
+          "gc_sigma": 12.0,
+          "err_up": 6.0,
+          "err_dn": 6.0,
+          "pred": {
+            "newton": 1.76,
+            "mond_efe": 2.41,
+            "mond_iso": 15.1,
+            "void_v60_untrunc": 3.68,
+            "void_v61_turnaround": 3.21
+          },
+          "chi2": {
+            "newton": 2.91,
+            "mond_efe": 2.56,
+            "mond_iso": 0.27,
+            "void_v60_untrunc": 1.92,
+            "void_v61_turnaround": 2.15
+          }
+        }
+      ]
+    },
+    "outer_1.00Mpc": {
+      "r_3d_mpc": 1.0,
+      "phi_bg_1e5": 1.4,
+      "f_coh_v61": 0.653,
+      "summary": {
+        "newton": {
+          "chi2": 61.79,
+          "red_chi2": 7.72,
+          "dChi2_vs_mond_efe": -4.54,
+          "med_abs_z": 2.8
+        },
+        "mond_efe": {
+          "chi2": 57.25,
+          "red_chi2": 7.16,
+          "dChi2_vs_mond_efe": 0.0,
+          "med_abs_z": 2.69
+        },
+        "mond_iso": {
+          "chi2": 40.15,
+          "red_chi2": 5.02,
+          "dChi2_vs_mond_efe": 17.09,
+          "med_abs_z": 2.24
+        },
+        "void_v60_untrunc": {
+          "chi2": 52.2,
+          "red_chi2": 6.52,
+          "dChi2_vs_mond_efe": 5.05,
+          "med_abs_z": 2.56
+        },
+        "void_v61_turnaround": {
+          "chi2": 54.95,
+          "red_chi2": 6.87,
+          "dChi2_vs_mond_efe": 2.3,
+          "med_abs_z": 2.63
+        }
+      },
+      "galaxies": [
+        {
+          "name": "NGVSUDG-19",
+          "gc_sigma": 61.0,
+          "err_up": 47.0,
+          "err_dn": 23.0,
+          "pred": {
+            "newton": 4.52,
+            "mond_efe": 6.77,
+            "mond_iso": 15.64,
+            "void_v60_untrunc": 9.55,
+            "void_v61_turnaround": 8.0
+          },
+          "chi2": {
+            "newton": 6.03,
+            "mond_efe": 5.56,
+            "mond_iso": 3.89,
+            "void_v60_untrunc": 5.0,
+            "void_v61_turnaround": 5.31
+          }
+        },
+        {
+          "name": "NGVSUDG-20",
+          "gc_sigma": 89.0,
+          "err_up": 42.0,
+          "err_dn": 27.0,
+          "pred": {
+            "newton": 1.64,
+            "mond_efe": 2.46,
+            "mond_iso": 10.42,
+            "void_v60_untrunc": 3.46,
+            "void_v61_turnaround": 2.9
+          },
+          "chi2": {
+            "newton": 10.47,
+            "mond_efe": 10.27,
+            "mond_iso": 8.47,
+            "void_v60_untrunc": 10.04,
+            "void_v61_turnaround": 10.17
+          }
+        },
+        {
+          "name": "VCC 1017",
+          "gc_sigma": 83.0,
+          "err_up": 33.0,
+          "err_dn": 22.0,
+          "pred": {
+            "newton": 7.48,
+            "mond_efe": 11.22,
+            "mond_iso": 23.94,
+            "void_v60_untrunc": 15.82,
+            "void_v61_turnaround": 13.25
+          },
+          "chi2": {
+            "newton": 11.78,
+            "mond_efe": 10.64,
+            "mond_iso": 7.21,
+            "void_v60_untrunc": 9.32,
+            "void_v61_turnaround": 10.05
+          }
+        },
+        {
+          "name": "VCC 1052",
+          "gc_sigma": 6.0,
+          "err_up": 11.0,
+          "err_dn": 4.0,
+          "pred": {
+            "newton": 6.27,
+            "mond_efe": 9.41,
+            "mond_iso": 21.19,
+            "void_v60_untrunc": 13.27,
+            "void_v61_turnaround": 11.11
+          },
+          "chi2": {
+            "newton": 0.0,
+            "mond_efe": 0.1,
+            "mond_iso": 1.91,
+            "void_v60_untrunc": 0.44,
+            "void_v61_turnaround": 0.22
+          }
+        },
+        {
+          "name": "VCC 615",
+          "gc_sigma": 36.0,
+          "err_up": 22.0,
+          "err_dn": 18.0,
+          "pred": {
+            "newton": 4.77,
+            "mond_efe": 7.16,
+            "mond_iso": 16.3,
+            "void_v60_untrunc": 10.09,
+            "void_v61_turnaround": 8.45
+          },
+          "chi2": {
+            "newton": 3.01,
+            "mond_efe": 2.57,
+            "mond_iso": 1.2,
+            "void_v60_untrunc": 2.07,
+            "void_v61_turnaround": 2.34
+          }
+        },
+        {
+          "name": "VCC 811",
+          "gc_sigma": 64.0,
+          "err_up": 33.0,
+          "err_dn": 19.0,
+          "pred": {
+            "newton": 4.39,
+            "mond_efe": 6.59,
+            "mond_iso": 16.25,
+            "void_v60_untrunc": 9.3,
+            "void_v61_turnaround": 7.78
+          },
+          "chi2": {
+            "newton": 9.84,
+            "mond_efe": 9.13,
+            "mond_iso": 6.32,
+            "void_v60_untrunc": 8.29,
+            "void_v61_turnaround": 8.75
+          }
+        },
+        {
+          "name": "VLSB-B",
+          "gc_sigma": 45.0,
+          "err_up": 14.0,
+          "err_dn": 10.0,
+          "pred": {
+            "newton": 2.88,
+            "mond_efe": 4.32,
+            "mond_iso": 11.99,
+            "void_v60_untrunc": 6.1,
+            "void_v61_turnaround": 5.1
+          },
+          "chi2": {
+            "newton": 17.74,
+            "mond_efe": 16.55,
+            "mond_iso": 10.9,
+            "void_v60_untrunc": 15.13,
+            "void_v61_turnaround": 15.92
+          }
+        },
+        {
+          "name": "VLSB-D",
+          "gc_sigma": 12.0,
+          "err_up": 6.0,
+          "err_dn": 6.0,
+          "pred": {
+            "newton": 1.76,
+            "mond_efe": 2.64,
+            "mond_iso": 15.1,
+            "void_v60_untrunc": 3.73,
+            "void_v61_turnaround": 3.12
+          },
+          "chi2": {
+            "newton": 2.91,
+            "mond_efe": 2.43,
+            "mond_iso": 0.27,
+            "void_v60_untrunc": 1.9,
+            "void_v61_turnaround": 2.19
+          }
+        }
+      ]
+    }
+  }
+}

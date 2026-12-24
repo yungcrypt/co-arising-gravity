@@ -1,0 +1,94 @@
+{
+  "run_id": "07_v12_bayesian_cov_20261223T193755Z",
+  "N": 161,
+  "regime_A_baseline_cov": {
+    "covariance": {
+      "rho_cluster": 0.5,
+      "sigma_sys_dex": 0.0
+    },
+    "models": {
+      "M1_standard_mond": {
+        "k": 1,
+        "chi2_cov": 680.28,
+        "red_chi2": 4.252,
+        "lnL_max": -110.13,
+        "lnZ": -113.06,
+        "lnB_void_vs_model": 235.99
+      },
+      "M2_buddhas_void": {
+        "k": 2,
+        "chi2_cov": 203.14,
+        "red_chi2": 1.278,
+        "lnL_max": 128.45,
+        "lnZ": 122.93,
+        "best_phi0_c2": 4.299e-05,
+        "best_p": 2.267,
+        "lnB_void_vs_model": 0.0
+      },
+      "M3_hydro_lcdm_2regime": {
+        "k": 3,
+        "chi2_cov": 255.8,
+        "red_chi2": 1.619,
+        "lnL_max": 102.12,
+        "lnZ": 94.52,
+        "best_log_gdag": -9.921,
+        "best_log_acl": -9.561,
+        "best_gamma": -0.3,
+        "lnB_void_vs_model": 28.41
+      },
+      "M4_hydro_lcdm_plus_hse_bias": {
+        "k": 4,
+        "chi2_cov": 237.55,
+        "red_chi2": 1.513,
+        "lnL_max": 111.24,
+        "lnZ": 103.26,
+        "lnB_void_vs_model": 19.66
+      }
+    }
+  },
+  "regime_B_strict_cov_sys005": {
+    "covariance": {
+      "rho_cluster": 0.7,
+      "sigma_sys_dex": 0.05
+    },
+    "models": {
+      "M1_standard_mond": {
+        "k": 1,
+        "chi2_cov": 572.28,
+        "red_chi2": 3.577,
+        "lnL_max": -65.21,
+        "lnZ": -68.0,
+        "lnB_void_vs_model": 197.11
+      },
+      "M2_buddhas_void": {
+        "k": 2,
+        "chi2_cov": 173.07,
+        "red_chi2": 1.089,
+        "lnL_max": 134.4,
+        "lnZ": 129.11,
+        "best_phi0_c2": 4.762e-05,
+        "best_p": 2.6,
+        "lnB_void_vs_model": 0.0
+      },
+      "M3_hydro_lcdm_2regime": {
+        "k": 3,
+        "chi2_cov": 235.68,
+        "red_chi2": 1.492,
+        "lnL_max": 103.09,
+        "lnZ": 96.19,
+        "best_log_gdag": -9.921,
+        "best_log_acl": -9.561,
+        "best_gamma": -0.3,
+        "lnB_void_vs_model": 32.92
+      },
+      "M4_hydro_lcdm_plus_hse_bias": {
+        "k": 4,
+        "chi2_cov": 219.8,
+        "red_chi2": 1.4,
+        "lnL_max": 111.03,
+        "lnZ": 102.87,
+        "lnB_void_vs_model": 26.24
+      }
+    }
+  }
+}
