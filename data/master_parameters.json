@@ -1,0 +1,116 @@
+{
+  "manuscript_version": "6.1",
+  "manuscript_date": "2026-12-23",
+  "physical_constants": {
+    "alpha_inv": 137.035999,
+    "c_m_s": 299792458.0,
+    "a0_m_s2": 1.2e-10,
+    "z_dirac_horizon": 172.0
+  },
+  "gravitational_sector": {
+    "golden_earth": {
+      "c_gw_over_c": 1.0,
+      "gw170817_bound": 1e-15
+    },
+    "water_sector": {
+      "phi0_over_c2": 1.99e-5,
+      "p": 1.80,
+      "gauge": "FLRW turnaround-referenced |Phi_bg(r)| = max(0, |Phi(r)| - |Phi(2.0 * R_200)|)",
+      "v60_untruncated_phi0_over_c2": 2.58e-5,
+      "v60_untruncated_p": 1.777,
+      "a0_m_s2": 1.2e-10,
+      "calibration_n": 161,
+      "delta_bic_vs_curved_lcdm_v60": 22.01,
+      "lnB_vs_4param_hydro_lcdm_strict_cov": 44.73,
+      "red_chi2_strict_cov": 0.854,
+      "rms_dex": 0.0991
+    },
+    "wind_sector": {
+      "healing_length_kpc_max": 2.0,
+      "covariant_xi_over_sqrt_k2_pc_max": 3.3,
+      "v60_bullet_only_max_kpc": 80.0,
+      "bullet_astrometric_bound_kpc": 15.0,
+      "cmb_ell810_ratio": 1.0000,
+      "cmb_ell2080_ratio": 0.9994,
+      "bao_k010_pk_ratio": 0.9997,
+      "lss_k030_pk_ratio": 0.9735
+    },
+    "udg_decoupled_efe": {
+      "catalog_n_v60": 19,
+      "chi2_void_v60": 116.87,
+      "chi2_mond_efe_v60": 197.82,
+      "delta_chi2_v60": 80.95,
+      "clusters_rproj_n": 16,
+      "clusters_turnaround_chi2": 116.32,
+      "clusters_turnaround_delta_chi2_vs_mond": 46.37,
+      "perseus_turnaround_chi2": 11.49
+    }
+  },
+  "atomic_sector": {
+    "universal_parent_scale": {
+      "Z1": 189.1,
+      "x1": 1.380
+    },
+    "law_1_hydride_bond": {
+      "m": 1,
+      "beta": 0.563,
+      "x0": 1.397,
+      "Z0": 191.4,
+      "p": 1.538,
+      "train_rms_pct": 1.64,
+      "oos_rms_pct": 2.91
+    },
+    "law_2_inert_pair_gas": {
+      "m": 2,
+      "beta": 0.829,
+      "x0": 0.963,
+      "Z0": 132.0,
+      "p": 2.0,
+      "train_rms_pct": 2.12,
+      "oos_rms_pct": 3.44
+    },
+    "law_3_polarizability": {
+      "m": 3,
+      "beta": 0.799,
+      "x0": 0.754,
+      "Z0": 103.3,
+      "p": 2.0,
+      "train_rms_pct": 9.73,
+      "oos_rms_pct": 10.33
+    },
+    "law_4b_bulk_cohesion": {
+      "m": 4,
+      "beta": 0.164,
+      "x0": 0.690,
+      "Z0": 94.5,
+      "x_crit": 0.690,
+      "Z_crit": 94.55,
+      "x_SO": 0.754,
+      "Z_SO": 103.3,
+      "train_rms_pct": 7.10,
+      "oos_rms_pct": 28.1,
+      "delta_bic_vs_classical": 6.66
+    },
+    "group1_ionization_test_a": {
+      "m": 2,
+      "beta": 0.76,
+      "x0": 0.910,
+      "Z0": 124.7,
+      "e119_predicted_ev": 4.786,
+      "e119_benchmark_ev": 4.7839
+    },
+    "aurophilicity_test_b": {
+      "m": 6,
+      "Z0_predicted": 77.2,
+      "x0_predicted": 0.563,
+      "gold_Z": 79
+    },
+    "sabatier_fcc111": {
+      "b_ev": 0.006,
+      "m": 0.406,
+      "A_rel_ev": 2.963,
+      "rms_ev": 0.2045,
+      "delta_bic_vs_classical": 10.33
+    }
+  }
+}

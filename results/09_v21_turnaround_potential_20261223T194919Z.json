@@ -1,0 +1,168 @@
+{
+  "run_id": "09_v21_turnaround_potential_20261223T194919Z",
+  "covariance_regime": "Strict V-1.2 (rho=0.70, sys=0.05 dex)",
+  "ref_lnZ_M3": 96.19,
+  "ref_lnZ_M4": 102.87,
+  "sweep": [
+    {
+      "r_ta_boundary": "1.5*R200",
+      "best_phi0_c2": 1.398e-05,
+      "best_p": 1.533,
+      "chi2_cov_161": 132.43,
+      "red_chi2_161": 0.833,
+      "lnZ_void": 149.19,
+      "lnB_vs_M3_hydro_lcdm": 53.0,
+      "lnB_vs_M4_hydro_lcdm_hse": 46.32,
+      "xcop_outskirt_profile": {
+        "0.10R500": {
+          "M_Void_over_M_NFW": 1.002,
+          "a_eff_over_a0": 10.075
+        },
+        "0.25R500": {
+          "M_Void_over_M_NFW": 0.938,
+          "a_eff_over_a0": 7.191
+        },
+        "0.50R500": {
+          "M_Void_over_M_NFW": 0.962,
+          "a_eff_over_a0": 4.839
+        },
+        "1.00R500": {
+          "M_Void_over_M_NFW": 1.013,
+          "a_eff_over_a0": 2.559
+        },
+        "1.50R500": {
+          "M_Void_over_M_NFW": 0.999,
+          "a_eff_over_a0": 1.548
+        },
+        "2.00R500": {
+          "M_Void_over_M_NFW": 0.963,
+          "a_eff_over_a0": 1.106
+        },
+        "3.00R500": {
+          "M_Void_over_M_NFW": 1.138,
+          "a_eff_over_a0": 1.0
+        }
+      }
+    },
+    {
+      "r_ta_boundary": "2.0*R200",
+      "best_phi0_c2": 1.99e-05,
+      "best_p": 1.8,
+      "chi2_cov_161": 135.81,
+      "red_chi2_161": 0.854,
+      "lnZ_void": 147.6,
+      "lnB_vs_M3_hydro_lcdm": 51.41,
+      "lnB_vs_M4_hydro_lcdm_hse": 44.73,
+      "xcop_outskirt_profile": {
+        "0.10R500": {
+          "M_Void_over_M_NFW": 0.954,
+          "a_eff_over_a0": 9.17
+        },
+        "0.25R500": {
+          "M_Void_over_M_NFW": 0.889,
+          "a_eff_over_a0": 6.44
+        },
+        "0.50R500": {
+          "M_Void_over_M_NFW": 0.919,
+          "a_eff_over_a0": 4.506
+        },
+        "1.00R500": {
+          "M_Void_over_M_NFW": 0.992,
+          "a_eff_over_a0": 2.423
+        },
+        "1.50R500": {
+          "M_Void_over_M_NFW": 1.01,
+          "a_eff_over_a0": 1.597
+        },
+        "2.00R500": {
+          "M_Void_over_M_NFW": 1.042,
+          "a_eff_over_a0": 1.243
+        },
+        "3.00R500": {
+          "M_Void_over_M_NFW": 1.138,
+          "a_eff_over_a0": 1.002
+        }
+      }
+    },
+    {
+      "r_ta_boundary": "2.5*R200",
+      "best_phi0_c2": 2.239e-05,
+      "best_p": 1.933,
+      "chi2_cov_161": 138.74,
+      "red_chi2_161": 0.873,
+      "lnZ_void": 146.11,
+      "lnB_vs_M3_hydro_lcdm": 49.92,
+      "lnB_vs_M4_hydro_lcdm_hse": 43.24,
+      "xcop_outskirt_profile": {
+        "0.10R500": {
+          "M_Void_over_M_NFW": 0.966,
+          "a_eff_over_a0": 9.429
+        },
+        "0.25R500": {
+          "M_Void_over_M_NFW": 0.899,
+          "a_eff_over_a0": 6.756
+        },
+        "0.50R500": {
+          "M_Void_over_M_NFW": 0.936,
+          "a_eff_over_a0": 4.801
+        },
+        "1.00R500": {
+          "M_Void_over_M_NFW": 1.022,
+          "a_eff_over_a0": 2.551
+        },
+        "1.50R500": {
+          "M_Void_over_M_NFW": 1.041,
+          "a_eff_over_a0": 1.723
+        },
+        "2.00R500": {
+          "M_Void_over_M_NFW": 1.1,
+          "a_eff_over_a0": 1.352
+        },
+        "3.00R500": {
+          "M_Void_over_M_NFW": 1.17,
+          "a_eff_over_a0": 1.051
+        }
+      }
+    },
+    {
+      "r_ta_boundary": "inf (un-truncated)",
+      "best_phi0_c2": 4.536e-05,
+      "best_p": 2.533,
+      "chi2_cov_161": 172.95,
+      "red_chi2_161": 1.088,
+      "lnZ_void": 128.97,
+      "lnB_vs_M3_hydro_lcdm": 32.78,
+      "lnB_vs_M4_hydro_lcdm_hse": 26.1,
+      "xcop_outskirt_profile": {
+        "0.10R500": {
+          "M_Void_over_M_NFW": 0.881,
+          "a_eff_over_a0": 8.396
+        },
+        "0.25R500": {
+          "M_Void_over_M_NFW": 0.824,
+          "a_eff_over_a0": 6.079
+        },
+        "0.50R500": {
+          "M_Void_over_M_NFW": 0.895,
+          "a_eff_over_a0": 4.283
+        },
+        "1.00R500": {
+          "M_Void_over_M_NFW": 1.044,
+          "a_eff_over_a0": 2.922
+        },
+        "1.50R500": {
+          "M_Void_over_M_NFW": 1.155,
+          "a_eff_over_a0": 2.299
+        },
+        "2.00R500": {
+          "M_Void_over_M_NFW": 1.218,
+          "a_eff_over_a0": 1.893
+        },
+        "3.00R500": {
+          "M_Void_over_M_NFW": 1.437,
+          "a_eff_over_a0": 1.501
+        }
+      }
+    }
+  ]
+}

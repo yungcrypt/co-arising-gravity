@@ -1,0 +1,125 @@
+{
+  "run_id": "25_bio03_kruse_photobiology_20261224T014655Z",
+  "scope": "Principle-constrained biophysics (\u00a712) \u2014 zero gravitational/condensate operators",
+  "test1_spectral_penetration": [
+    {
+      "band": "UVB_300nm",
+      "lambda_nm": 300.0,
+      "photon_eV": 4.13,
+      "skin_1e_depth_mm": 0.04,
+      "target_depth_mm": 0.08,
+      "transmission_frac": 0.13534,
+      "mechanism": "Epidermal keratinocytes (p53 -> POMC -> alpha-MSH / beta-endorphin; Cui+07)"
+    },
+    {
+      "band": "UVA_380nm",
+      "lambda_nm": 380.0,
+      "photon_eV": 3.26,
+      "skin_1e_depth_mm": 0.15,
+      "target_depth_mm": 0.15,
+      "transmission_frac": 0.36788,
+      "mechanism": "Epidermis/upper dermis (OPN5 380 nm, Buhr+15; dermal NO release)"
+    },
+    {
+      "band": "Blue_480nm_retina",
+      "lambda_nm": 480.0,
+      "photon_eV": 2.58,
+      "skin_1e_depth_mm": 0.5,
+      "target_depth_mm": 0.01,
+      "transmission_frac": 0.9802,
+      "mechanism": "Retinal ipRGCs (OPN4 melanopsin 480 nm -> SCN circadian clock)"
+    },
+    {
+      "band": "Blue_470nm_subq_fat",
+      "lambda_nm": 470.0,
+      "photon_eV": 2.64,
+      "skin_1e_depth_mm": 0.45,
+      "target_depth_mm": 3.0,
+      "transmission_frac": 0.00127,
+      "mechanism": "Subcutaneous white adipocytes (OPN3 470 nm, Nayak+20; 3 mm human depth)"
+    },
+    {
+      "band": "Red_670nm_mito",
+      "lambda_nm": 670.0,
+      "photon_eV": 1.85,
+      "skin_1e_depth_mm": 2.5,
+      "target_depth_mm": 3.0,
+      "transmission_frac": 0.30119,
+      "mechanism": "Dermal/retinal/muscle mitochondria (CCO Cu_B/heme a3 + water; Shinhmar+20, Lima+19)"
+    },
+    {
+      "band": "NIR_810nm_mito",
+      "lambda_nm": 810.0,
+      "photon_eV": 1.53,
+      "skin_1e_depth_mm": 4.0,
+      "target_depth_mm": 5.0,
+      "transmission_frac": 0.2865,
+      "mechanism": "Deep dermis/muscle/brain (CCO Cu_A 810-830 nm + interfacial water)"
+    }
+  ],
+  "test2_nir_power_budget": {
+    "basal_metabolic_rate_W": 85.0,
+    "incident_650_900nm_W_on_0p5m2": 60.0,
+    "absorbed_by_CCO_W": 0.495,
+    "CCO_photon_power_pct_of_BMR": 0.58,
+    "verdict": "Catalytic/regulatory modulation (NO release, ATPase viscosity) = VIABLE; bulk caloric replacement / melanin water-splitting fuel = FALSIFIED (< 0.6% of BMR)"
+  },
+  "test3_deuterium_kie": [
+    {
+      "regime": "Typical H+/D+ F0F1-ATPase translocation (KIE=2.0)",
+      "KIE_kH_over_kD": 2.0,
+      "rate_gain_150_to_125ppm_pct": 0.0025,
+      "rate_drop_100pct_D2O_pct": 50.0
+    },
+    {
+      "regime": "Strong H+/D+ proton-wire transfer (KIE=3.0)",
+      "KIE_kH_over_kD": 3.0,
+      "rate_gain_150_to_125ppm_pct": 0.005,
+      "rate_drop_100pct_D2O_pct": 66.7
+    },
+    {
+      "regime": "Max primary C-H bond cleavage ceiling (KIE=7.0)",
+      "KIE_kH_over_kD": 7.0,
+      "rate_gain_150_to_125ppm_pct": 0.01499,
+      "rate_drop_100pct_D2O_pct": 85.7
+    }
+  ],
+  "test4_upe_vs_opsin_dark_noise": [
+    {
+      "source": "Endogenous basal UPE (25 ph/cm^2/s)",
+      "flux_ph_cm2_s": 25.0,
+      "capture_rate_per_opsin_s": 3.75e-15,
+      "SNR_vs_310K_dark_noise": 3.75e-12,
+      "cell_1e6_opsins_events_s": 3.75e-09,
+      "cell_dark_noise_events_s": 1000.0,
+      "signaling_viable": false
+    },
+    {
+      "source": "Acute oxidative-burst UPE (1,000 ph/cm^2/s)",
+      "flux_ph_cm2_s": 1000.0,
+      "capture_rate_per_opsin_s": 1.5e-13,
+      "SNR_vs_310K_dark_noise": 1.5e-10,
+      "cell_1e6_opsins_events_s": 1.5e-07,
+      "cell_dark_noise_events_s": 1000.0,
+      "signaling_viable": false
+    },
+    {
+      "source": "Dim twilight / indoor screen (1e12 ph/cm^2/s)",
+      "flux_ph_cm2_s": 1000000000000.0,
+      "capture_rate_per_opsin_s": 0.00015,
+      "SNR_vs_310K_dark_noise": 0.15,
+      "cell_1e6_opsins_events_s": 150.0,
+      "cell_dark_noise_events_s": 1000.0,
+      "signaling_viable": true
+    },
+    {
+      "source": "Midday outdoor sunlight (1e16 ph/cm^2/s)",
+      "flux_ph_cm2_s": 1e+16,
+      "capture_rate_per_opsin_s": 1.5,
+      "SNR_vs_310K_dark_noise": 1500.0,
+      "cell_1e6_opsins_events_s": 1500000.0,
+      "cell_dark_noise_events_s": 1000.0,
+      "signaling_viable": true
+    }
+  ]
+}

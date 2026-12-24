@@ -1,0 +1,56 @@
+{
+  "run_id": "16_n01_blind_rexcess_31_20261223T202327Z",
+  "source": "Pratt et al. (2009) A&A 498, 361 (arXiv:0809.3784 Table 1)",
+  "N": 31,
+  "median_fgas_500": 0.1112,
+  "models_zero_free_params": {
+    "standard_mond": {
+      "N": 31,
+      "rms_dex": 0.171,
+      "mean_bias_dex": 0.168,
+      "chi2_at_0p08dex": 141.62,
+      "red_chi2": 4.57,
+      "CC_mean_dex": 0.1643,
+      "NCC_mean_dex": 0.1697,
+      "CC_minus_NCC_dex": -0.0055,
+      "Relaxed_mean_dex": 0.1701,
+      "Disturbed_mean_dex": 0.1646
+    },
+    "hydro_lcdm_M3_locked": {
+      "N": 31,
+      "rms_dex": 0.3613,
+      "mean_bias_dex": -0.3595,
+      "chi2_at_0p08dex": 632.21,
+      "red_chi2": 20.39,
+      "CC_mean_dex": -0.3625,
+      "NCC_mean_dex": -0.3581,
+      "CC_minus_NCC_dex": -0.0043,
+      "Relaxed_mean_dex": -0.3565,
+      "Disturbed_mean_dex": -0.3644
+    },
+    "void_v60_untrunc_locked": {
+      "N": 31,
+      "rms_dex": 0.0596,
+      "mean_bias_dex": -0.015,
+      "chi2_at_0p08dex": 17.19,
+      "red_chi2": 0.55,
+      "CC_mean_dex": -0.0238,
+      "NCC_mean_dex": -0.0107,
+      "CC_minus_NCC_dex": -0.0131,
+      "Relaxed_mean_dex": -0.0266,
+      "Disturbed_mean_dex": 0.0034
+    },
+    "void_v61_turnaround_locked": {
+      "N": 31,
+      "rms_dex": 0.0823,
+      "mean_bias_dex": 0.0767,
+      "chi2_at_0p08dex": 32.77,
+      "red_chi2": 1.06,
+      "CC_mean_dex": 0.0698,
+      "NCC_mean_dex": 0.08,
+      "CC_minus_NCC_dex": -0.0102,
+      "Relaxed_mean_dex": 0.0699,
+      "Disturbed_mean_dex": 0.0874
+    }
+  }
+}
