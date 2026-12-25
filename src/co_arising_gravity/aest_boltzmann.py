@@ -125,6 +125,7 @@ def solve_mode_aest_boltzmann(
     w_0=0.0,
     K_B=0.05,
     lmax_hier=6,
+    z_start_grad=None,
 ):
     """
     Solve the exact conformal-Newtonian relativistic Boltzmann ODE system for wavenumber k (Mpc^-1)
@@ -255,9 +256,12 @@ def solve_mode_aest_boltzmann(
         # Pi_Q = p_dQ * dQ + p_vQ * vQ + p_E * E_ae + p_A * alp
         w_Q = min(w_0 / (a ** 3), 0.33) if w_0 > 0.0 else 0.0
         c_ad2 = min(c_ad2_0 / (a ** 3) if w_0 > 0.0 else c_ad2_0, 0.33)
-        c_void2 = (L_grad_Mpc * k / a) ** 2
-        if c_void2 > 0.333:
-            c_void2 = 0.333 * (c_void2 / (0.333 + c_void2))
+        if L_grad_Mpc > 0.0 and (z_start_grad is None or (1.0 / a - 1.0) <= z_start_grad):
+            x_grad2 = (L_grad_Mpc * k / a) ** 2
+            # Smooth causal gradient sound speed squared: x^2 / (1 + 3 x^2) <= 1/3 < 1
+            c_void2 = x_grad2 / (1.0 + 3.0 * x_grad2)
+        else:
+            c_void2 = 0.0
         p_dQ = c_ad2 + c_void2
         if has_cad and c_ad2 > 0.0:
             ae_fac = c_ad2 * (k2 / (2.0 * cQ))
@@ -431,7 +435,17 @@ def solve_mode_aest_boltzmann(
     return S_T, S_E, float(delta_m_0)
 
 
-def compute_cmb_and_pk(bg, ell_list, k_grid, eta_los, L_grad_Mpc=0.0, c_ad2_0=0.0, w_0=0.0, K_B=0.05):
+def compute_cmb_and_pk(
+    bg,
+    ell_list,
+    k_grid,
+    eta_los,
+    L_grad_Mpc=0.0,
+    c_ad2_0=0.0,
+    w_0=0.0,
+    K_B=0.05,
+    z_start_grad=None,
+):
     """
     Compute full relativistic C_ell^{TT, TE, EE} and linear P(k, z=0) using the
     exact Seljak-Zaldarriaga (1996) CMBFAST k-splitting algorithm:
@@ -448,7 +462,14 @@ def compute_cmb_and_pk(bg, ell_list, k_grid, eta_los, L_grad_Mpc=0.0, c_ad2_0=0.
 
     for ik, k in enumerate(k_grid):
         st, se, dm0 = solve_mode_aest_boltzmann(
-            float(k), bg, eta_los, L_grad_Mpc=L_grad_Mpc, c_ad2_0=c_ad2_0, w_0=w_0, K_B=K_B
+            float(k),
+            bg,
+            eta_los,
+            L_grad_Mpc=L_grad_Mpc,
+            c_ad2_0=c_ad2_0,
+            w_0=w_0,
+            K_B=K_B,
+            z_start_grad=z_start_grad,
         )
         S_T_mat[ik] = st
         S_E_mat[ik] = se
