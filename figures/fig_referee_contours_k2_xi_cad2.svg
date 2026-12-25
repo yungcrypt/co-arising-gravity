@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520">
+  <defs>
+    <style>
+      .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #111827; }
+      .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #374151; }
+      .axis-label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: bold; fill: #1f2937; }
+      .tick { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #374151; }
+      .note { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; font-weight: bold; }
+      .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 9.5px; fill: #1f2937; }
+      .grid { stroke: #e5e7eb; stroke-width: 1; stroke-dasharray: 3,3; }
+      .axis { stroke: #111827; stroke-width: 1.4; fill: none; }
+    </style>
+    <pattern id="diagHatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.32" />
+    </pattern>
+    <clipPath id="clipA"><rect x="75" y="75" width="430" height="365"/></clipPath>
+    <clipPath id="clipB"><rect x="625" y="75" width="445" height="365"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1120" height="520" fill="#ffffff"/>
+  <text x="560" y="26" text-anchor="middle" class="title">Relativistic AeST / Co-Arising Cosmology Referee Audit: Single-Operator No-Go &amp; Viable Linear Wind Corner</text>
+  <text x="560" y="44" text-anchor="middle" class="subtitle">Fixed-parameter diagonal Planck 2018 PR3 (215 TT+TE+EE bins, &#8467; = 48&#8211;2499) + smooth causal c&#178;_grad(k,a) = x&#178;/(1+3x&#178;)</text>
+  <text x="290" y="64" text-anchor="middle" class="axis-label">(a) Single-Operator (K&#8322;, &#958;_cov) Plane: 10&#8310;&#215; Empty Intersection</text>
+  <rect x="75" y="75" width="430" height="365" fill="#f9fafb" stroke="none"/>
+  <line x1="75.0" y1="75" x2="75.0" y2="440" class="grid"/>
+  <text x="75.0" y="456" text-anchor="middle" class="tick">10^-8</text>
+  <line x1="182.5" y1="75" x2="182.5" y2="440" class="grid"/>
+  <text x="182.5" y="456" text-anchor="middle" class="tick">10^-6</text>
+  <line x1="290.0" y1="75" x2="290.0" y2="440" class="grid"/>
+  <text x="290.0" y="456" text-anchor="middle" class="tick">10^-4</text>
+  <line x1="397.5" y1="75" x2="397.5" y2="440" class="grid"/>
+  <text x="397.5" y="456" text-anchor="middle" class="tick">10^-2</text>
+  <line x1="505.0" y1="75" x2="505.0" y2="440" class="grid"/>
+  <text x="505.0" y="456" text-anchor="middle" class="tick">10^0</text>
+  <line x1="75" y1="409.6" x2="505" y2="409.6" class="grid"/>
+  <text x="67" y="413.1" text-anchor="end" class="tick">10^-4</text>
+  <line x1="75" y1="348.8" x2="505" y2="348.8" class="grid"/>
+  <text x="67" y="352.2" text-anchor="end" class="tick">10^-2</text>
+  <line x1="75" y1="287.9" x2="505" y2="287.9" class="grid"/>
+  <text x="67" y="291.4" text-anchor="end" class="tick">1</text>
+  <line x1="75" y1="227.1" x2="505" y2="227.1" class="grid"/>
+  <text x="67" y="230.6" text-anchor="end" class="tick">10^2</text>
+  <line x1="75" y1="166.2" x2="505" y2="166.2" class="grid"/>
+  <text x="67" y="169.8" text-anchor="end" class="tick">10^4</text>
+  <line x1="75" y1="105.4" x2="505" y2="105.4" class="grid"/>
+  <text x="67" y="108.9" text-anchor="end" class="tick">10^6</text>
+  <g clip-path="url(#clipA)">
+    <polygon points="75.0,418.7 505.0,297.1 505.0,14.2 75.0,14.2" fill="url(#diagHatch)"/>
+    <polygon points="75.0,423.5 505.0,301.8 505.0,297.1 75.0,418.7" fill="#99f6e4" fill-opacity="0.75"/>
+    <polygon points="75.0,423.5 505.0,301.8 505.0,500.8 75.0,500.8" fill="#0d9488" fill-opacity="0.22"/>
+    <line x1="75.0" y1="423.5" x2="505.0" y2="301.8" stroke="#0f766e" stroke-width="2.0"/>
+    <line x1="75.0" y1="418.7" x2="505.0" y2="297.1" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <line x1="75.0" y1="393.7" x2="505.0" y2="272.0" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,3"/>
+    <polygon points="75.0,237.6 505.0,116.0 505.0,111.1 75.0,232.8" fill="#f59e0b" fill-opacity="0.55" stroke="#b45309" stroke-width="1.5"/>
+    <circle cx="409.6" cy="138.8" r="5" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="401.6" y="128.8" text-anchor="end" class="small" fill="#92400e">Old canonical (K&#8322;=0.0168, &#958;=80 kpc)</text>
+    <line x1="290.0" y1="180.8" x2="290.0" y2="353.9" stroke="#991b1b" stroke-width="2.0"/>
+    <polygon points="290.0,178.8 286.0,186.8 294.0,186.8" fill="#991b1b"/>
+    <polygon points="290.0,355.9 286.0,347.9 294.0,347.9" fill="#991b1b"/>
+    <rect x="206.0" y="248.4" width="168" height="36" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#991b1b" stroke-width="1"/>
+    <text x="290.0" y="263.4" text-anchor="middle" class="note" fill="#991b1b">EMPTY INTERSECTION</text>
+    <text x="290.0" y="278.4" text-anchor="middle" class="small" fill="#991b1b">~10&#8310;&#215; gap &#8594; decouple x&#8320; &amp; L_grad</text>
+    <text x="193.2" y="199.7" class="note" fill="#92400e">Static Clusters: R_dec = 450&#8211;650 kpc</text>
+    <text x="115.0" y="365.0" class="small" fill="#dc2626">Old 2-fluid proxy (L=3.34 pc, &#916;&#967;&#178;=+131)</text>
+    <text x="257.8" y="403.5" class="note" fill="#0f766e">Planck 2018 Allowed (L_grad &#8804; 0.35 pc)</text>
+    <text x="257.8" y="421.8" class="small" fill="#0f766e">Constant K&#8322; &gt; 0, ghost-free q&#956;&#957;&#8711;_&#956;Q&#8711;_&#957;Q</text>
+  </g>
+  <rect x="75" y="75" width="430" height="365" class="axis"/>
+  <text x="290.0" y="478" text-anchor="middle" class="axis-label">Constant Stiffness K&#8322; (log scale)</text>
+  <text x="20" y="257.5" text-anchor="middle" class="axis-label" transform="rotate(-90 20 257.5)">Covariant Gradient Scale &#958;_cov (pc, log scale)</text>
+  <text x="848" y="64" text-anchor="middle" class="axis-label">(b) Decoupled Linear Wind: Planck &#916;&#967;&#178; &amp; S&#8328; Viable Corner</text>
+  <rect x="625" y="75" width="445" height="365" fill="#f9fafb" stroke="none"/>
+  <line x1="625.0" y1="75" x2="625.0" y2="440" class="grid"/>
+  <text x="625.0" y="456" text-anchor="middle" class="tick">0.0</text>
+  <line x1="714.0" y1="75" x2="714.0" y2="440" class="grid"/>
+  <text x="714.0" y="456" text-anchor="middle" class="tick">0.2</text>
+  <line x1="803.0" y1="75" x2="803.0" y2="440" class="grid"/>
+  <text x="803.0" y="456" text-anchor="middle" class="tick">0.4</text>
+  <line x1="892.0" y1="75" x2="892.0" y2="440" class="grid"/>
+  <text x="892.0" y="456" text-anchor="middle" class="tick">0.6</text>
+  <line x1="981.0" y1="75" x2="981.0" y2="440" class="grid"/>
+  <text x="981.0" y="456" text-anchor="middle" class="tick">0.8</text>
+  <line x1="1070.0" y1="75" x2="1070.0" y2="440" class="grid"/>
+  <text x="1070.0" y="456" text-anchor="middle" class="tick">1.0</text>
+  <line x1="625" y1="440.0" x2="1070" y2="440.0" class="grid"/>
+  <text x="618" y="443.5" text-anchor="end" class="tick">0 (floor)</text>
+  <line x1="625" y1="318.3" x2="1070" y2="318.3" class="grid"/>
+  <text x="618" y="321.8" text-anchor="end" class="tick">10^-7</text>
+  <line x1="625" y1="196.7" x2="1070" y2="196.7" class="grid"/>
+  <text x="618" y="200.2" text-anchor="end" class="tick">10^-6</text>
+  <line x1="625" y1="75.0" x2="1070" y2="75.0" class="grid"/>
+  <text x="618" y="78.5" text-anchor="end" class="tick">10^-5</text>
+  <g clip-path="url(#clipB)">
+    <rect x="625.0" y="233.3" width="155.8" height="206.7" fill="#10b981" fill-opacity="0.22" stroke="#059669" stroke-width="1.6"/>
+    <rect x="625.0" y="75.0" width="445.0" height="121.7" fill="#f59e0b" fill-opacity="0.18"/>
+    <line x1="625.0" y1="196.7" x2="1070.0" y2="196.7" stroke="#d97706" stroke-width="1.6" stroke-dasharray="6,3"/>
+    <rect x="847.5" y="75.0" width="222.5" height="365.0" fill="url(#diagHatch)"/>
+    <line x1="753.4" y1="75" x2="753.4" y2="440" stroke="#047857" stroke-width="2.0"/>
+    <text x="756.4" y="93" class="small" fill="#047857" font-weight="bold">&#916;&#967;&#178;=1</text>
+    <line x1="875.8" y1="75" x2="875.8" y2="440" stroke="#0369a1" stroke-width="2.0" stroke-dasharray="6,3"/>
+    <text x="878.8" y="93" class="small" fill="#0369a1" font-weight="bold">&#916;&#967;&#178;=4 (2&#963;)</text>
+    <line x1="1012.2" y1="75" x2="1012.2" y2="440" stroke="#b91c1c" stroke-width="2.0" stroke-dasharray="3,3"/>
+    <text x="1008.2" y="93" text-anchor="end" class="small" fill="#b91c1c" font-weight="bold">&#916;&#967;&#178;=9 (3&#963;)</text>
+    <circle cx="625.0" cy="430.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="714.0" cy="430.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="708.0" y="421.3" text-anchor="end" class="small">+0.5 | S&#8328;=0.83</text>
+    <circle cx="780.8" cy="430.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="780.8" y="418.3" text-anchor="middle" class="small">+1.3 | S&#8328;=0.82</text>
+    <circle cx="847.5" cy="430.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="853.5" y="434.3" text-anchor="start" class="small">+3.0 | S&#8328;=0.82</text>
+    <circle cx="981.0" cy="430.3" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="975.0" y="418.3" text-anchor="end" class="small">+7.7 | S&#8328;=0.81</text>
+    <circle cx="647.2" cy="260.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="714.0" cy="318.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="708.0" y="311.3" text-anchor="end" class="small">+0.5 | S&#8328;=0.81</text>
+    <circle cx="714.0" cy="196.7" r="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="708.0" y="189.7" text-anchor="end" class="small">+0.4 | S&#8328;=0.71</text>
+    <circle cx="780.8" cy="318.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="786.8" y="311.3" text-anchor="start" class="small">+1.0 | S&#8328;=0.81</text>
+    <circle cx="780.8" cy="260.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="786.8" y="254.3" text-anchor="start" class="small">+1.1 | S&#8328;=0.78</text>
+    <circle cx="780.8" cy="196.7" r="4.5" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="786.8" y="189.7" text-anchor="start" class="small">+0.9 | S&#8328;=0.71</text>
+    <circle cx="847.5" cy="318.3" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="702.9" y="360.9" text-anchor="middle" class="note" fill="#065f46">VIABLE CORNER</text>
+    <text x="702.9" y="388.9" text-anchor="middle" class="small" fill="#065f46">L &#8804; 0.35 pc, S&#8328;=0.78&#8211;0.83</text>
+    <text x="838.6" y="129.8" text-anchor="middle" class="note" fill="#b45309">LSS Excluded (S&#8328; &lt; 0.71)</text>
+    <text x="967.7" y="324.4" text-anchor="middle" class="note" fill="#991b1b">Planck CMB</text>
+    <text x="967.7" y="352.4" text-anchor="middle" class="note" fill="#991b1b">Excluded (&gt;2&#963;)</text>
+  </g>
+  <rect x="625" y="75" width="445" height="365" class="axis"/>
+  <text x="847.5" y="478" text-anchor="middle" class="axis-label">Covariant Wind Gradient Length L_grad = &#958;_cov / &#8730;K&#8322; (pc)</text>
+  <text x="562" y="257.5" text-anchor="middle" class="axis-label" transform="rotate(-90 562 257.5)">AeST Adiabatic Sound Speed c&#178;_ad</text>
+  <text x="560" y="505" text-anchor="middle" class="small" fill="#374151">Radiation-Era Ablation (L_grad = 3.34 pc, fixed RECFAST): Full z&#8804;10&#8310; &#916;&#967;&#178; = +130.8 | z_start=10&#8308; &#916;&#967;&#178; = +0.1 | z_start=3400 &#916;&#967;&#178; = +0.1 (99.9% from z &gt; 10&#8308; Q-sector Jeans suppression)</text>
+</svg>
