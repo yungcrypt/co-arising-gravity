@@ -16,7 +16,11 @@ Self-contained reproducibility archive containing all equations, ghost/causality
 # 2. Reproduce Tables II, III, IV + per-bin CLASH breakdown + r_cut/R_200 & rho in [0, 0.85] sweeps + 17-cluster jackknife
 ./scripts/run.sh repro_tables.py
 
-# 3. Reproduce dissociative mergers (4/4) and 20-pt DESI DR1 BAO + eBOSS RSD
+# 3. Reproduce self-consistent [2/2] spherical-collapse audit & Eckert+19 true f_gas / HSE audit
+./scripts/run.sh experiments/33_self_consistent_nfw_free_audit.py
+./scripts/run.sh experiments/34_eckert2019_fgas_and_hse_audit.py
+
+# 4. Reproduce dissociative mergers (4/4) and 20-pt DESI DR1 BAO + eBOSS RSD
 ./scripts/run.sh experiments/13_v23_merger_ensemble_ssfm.py
 ./scripts/run.sh experiments/18_n03_joint_planck_desi_rsd.py
 ```
@@ -40,6 +44,6 @@ Self-contained reproducibility archive containing all equations, ghost/causality
 ## Where the Lock Breaks (Summary — See [`docs/WHERE_THE_LOCK_BREAKS.md`](docs/WHERE_THE_LOCK_BREAKS.md))
 
 1. **Single-operator $(\xi_{\rm cov}, \mathcal{K}_2)$ intersection is empty ($10^6\times$ gap):** Static cluster $R_{\rm dec} = 450\text{--}650\;\mathrm{kpc}$ and Planck CMB $L_{\rm grad} \le 0.35\;\mathrm{pc}$ cannot share one linear operator; $x_0$ must reside in the nonlinear kinetic term $\mathcal{F}(X, Q)$.
-2. **Self-consistent baryon-only $\Phi$ gap:** Dropping NFW $\Phi(r)$ for iterative baryon-only $\Phi_{\rm sc}(r)$ raises CLASH $\chi^2(13)$ from $16.91 \to 25.70$ ($p=1.80$) and $17.70 \to 43.54$ ($p=2.00$), and replacing $2.0\,R_{200c}$ with a baryon-only dynamical $\bar{\rho}_{\rm eff} = 50\rho_c$ radius gives $50.59$ (while naive $\Delta_{\rm ta}=18$ fails at $264.6$).
-3. **REXCESS turnaround bias (`+0.0767` / `+0.0968 dex`):** Turnaround exposes the real gas-fraction mismatch between REXCESS ($f_{\rm gas} = 0.1112$) and X-COP ($0.1504$, predicting $+0.0656\;\mathrm{dex}$ in deep MOND) that un-truncated potentials fortuitously canceled.
+2. **Self-consistent baryon-only $\Phi$ & `[2/2]` saturation (`Exp 33`):** Unbounded $p \ge 2$ exhibits a critical feedback bifurcation ($d\Phi_{\rm sc}/dr \propto -\Phi_{\rm sc}^{p/2}$, CLASH $\chi^2 = 69.2$); bounding $a_{\rm eff}$ with a rational `[2/2]` ceiling ($a_{\max} = 45\,a_0$, same $k=2$) cures the runaway and cuts 100% self-consistent CLASH $\chi^2$ to `30.67` (`0.1024 dex`, $\ln B = +32.4 / +17.6$). Exact baryon-only spherical collapse derives $r_{\rm coll}^{\rm MOND} = 3.26\,R_{200}$ ($\chi^2 = 64.9$), while isolated 1-halo integration to $r_{\rm ta}^{\rm MOND} = 6.58\,R_{200}$ ($13.8\;\mathrm{Mpc}$) fails ($\ln B = -2.58$) because it crosses cosmic-web neighbors.
+3. **True Eckert+19 $f_{\rm gas}$ & REXCESS AGN-depletion diagnostic (`Exp 34`):** Using exact Eckert et al. (2019) Table 2 cluster gas fractions (`0.140`) cuts strict $p=2.00$ blind CLASH to `14.19` raw / `27.50` SC and brings mass-matched REXCESS ($M_{500} \ge 3\times 10^{14}$) to `0.049 dex` ($k=2$, $\chi^2_{\rm red}=0.38$) / `0.081 dex` ($p=2$, $\chi^2_{\rm red}=1.01$), while isolating an $r = -0.897$ residual anti-correlation with $\log_{10} f_{\rm gas}$ in low-mass ($M < 3\times 10^{14}$) AGN-depleted REXCESS systems.
 4. **Live falsification targets:** Virgo GC-UDG `NGVSUDG-11 / VLSB-B` ($+3.9\sigma$, pending stellar $\sigma_*$), full `plik` off-diagonal MCMC + Lyman-$\alpha$ forest constraints on $L_{\rm grad} \le 0.35\;\mathrm{pc}$, and Euclid/DESI $3.6\,R_{500}$ weak-lensing outskirts ($2.5\text{--}3.6\times$ over 1-halo NFW).
