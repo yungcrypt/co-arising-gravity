@@ -62,3 +62,13 @@ Auditing the 161-point calibration with exact cluster-by-cluster measured gas fr
 - **Does $\rho = 0.70$ manufacture the Bayesian evidence?** No: sweeping $\rho \in \{0.00, 0.30, 0.50, 0.70, 0.85\}$ at $\sigma_{\rm sys} = 0.05\;\mathrm{dex}$ yields $\ln B(\text{Void vs. 4-param Hydro-}\Lambda\text{CDM}) = +27.19, +29.38, +33.97, +44.67, +70.91$ ($k=2$) and $+26.51, +29.42, +34.33, +45.34, +71.66$ (strict $p=2, k=1$). The preference is already $>26$ log-units at **zero** intra-cluster correlation ($\rho = 0.00$), though we explicitly flag that very high $\rho \ge 0.85$ amplifies $\ln B$ because equicorrelated blocks penalize Hydro-$\Lambda$CDM's radial slope mismatch more strongly.
 - **17-Cluster Leave-One-Cluster-Out (LOCO) Jackknife:** $x_0 = (1.86 \pm 0.03)\times 10^{-5}$, $p = 1.744 \pm 0.032$, $\chi^2_{\rm red} = 0.852 \pm 0.024$ — no single cluster drives the calibration.
 - **Additional live falsification fronts:** Single-operator $(\xi_{\rm cov}, \mathcal{K}_2)$ unification is ruled out by $10^6\times$ (requiring decoupling $x_0 \in \mathcal{F}(X, Q)$ from $L_{\rm grad} \le 0.35\;\mathrm{pc}$; see `docs/boltzmann_eoms.md`); Virgo GC-UDG `NGVSUDG-11 / VLSB-B` remains a $+3.9\sigma$ tension pending stellar $\sigma_*$ spectroscopy; and Table V uses fixed-parameter diagonal binned Planck $\chi^2_{\rm diag}$ pending full `plik` off-diagonal MCMC + Lyman-$\alpha$ bounds.
+
+
+---
+
+## 5. C3PO Solar-Neighborhood Wide Binaries & Interpolating-Function Pinch (`Exp 54`)
+
+Auditing 11 interpolating functions $\mathcal{F}(X) / \nu(y)$ simultaneously on 83 SPARC spirals, the 161-pt master catalog, 31 blind REXCESS clusters, 13-bin blind CLASH lensing, and Solar-neighborhood wide binaries ($x_{\rm MW} = 3\times 10^{-7}$, Milky Way EFE $g_{\rm ext} = 1.78\,a_0$, $s = 10\;\mathrm{kAU}$, C3PO `arXiv:2512.19652`) at strict canonical $p = 2.0$:
+- **McGaugh RAR (`Exp n=1.0`):** Best SPARC (`0.1160 dex`), CLASH raw `15.92`, **fails C3PO** (`+11.81%` QUMOND boost, `2.50–3.10 sigma`).
+- **Super-Sharp (`Exp n>=2.0` / Std MOND `Alg a=2`):** Crushes C3PO (`<0.40–0.73 sigma`), slightly degrades SPARC (`0.1303–0.1401 dex`).
+- **Unique Sweet Spot (`Exp n=1.5`, $\nu_{1.5}(y) = [1 - e^{-y^{3/4}}]^{-2/3}$, $x_0 = 2.124\times 10^{-5}$):** **Passes all four gates simultaneously** — SPARC `0.1239 dex`, 161-pt $\chi^2_{\rm red} = 0.947$, blind REXCESS `0.1183 dex`, blind raw CLASH $\chi^2(13) = 15.41$, and C3PO wide binaries `+4.52%` (`0.96–1.19 sigma < 2 sigma`).

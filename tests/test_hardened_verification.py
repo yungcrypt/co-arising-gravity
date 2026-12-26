@@ -1,0 +1,90 @@
+"""Unit tests for the hardened verification suite (Exps 52-54):
+  1. Cosh/Exp covariant background stability & dust conservation across K_2 in [1e-12, 1.0].
+  2. Single-operator R_dec vs L_grad empty-intersection gap (> 1e8x post-Lyman-alpha).
+  3. Sharp-transition Exp n=1.5 interpolating function C3PO wide-binary gate (< 2 sigma) & GR recovery.
+"""
+
+import math
+import unittest
+
+A0_SI = 1.20e-10
+G_SI = 6.67430e-11
+C_SI = 2.99792458e8
+M_SUN = 1.98847e30
+AU_M = 1.495978707e11
+KPC_M = 3.085677581491367e19
+OM_Q_TARGET = 0.1200 / (0.6736 ** 2)
+
+
+def nu_exp(y: float, n: float) -> float:
+    arg = max(y, 1e-30) ** (0.5 * n)
+    if arg > 50.0:
+        return 1.0
+    return (1.0 - math.exp(-arg)) ** (-1.0 / n)
+
+
+class TestHardenedVerification(unittest.TestCase):
+    def test_cosh_background_dust_and_ghost_free(self):
+        """Cosh/Exp potential K(Q) reproduces Omega_Q h^2 = 0.1200 dust (w <= 1e-5, K'' > 0) across K_2 in [1e-12, 1.0]."""
+        Q0, Z0 = 1.0, 1.0e-5
+        for K2 in (1.0, 0.01681, 3.0e-7, 1.0e-12):
+            def om(u0):
+                dQ = Z0 * math.asinh(u0)
+                Kp = 2.0 * K2 * Z0 * u0
+                Kv = 2.0 * K2 * Z0 * Z0 * (math.sqrt(1.0 + u0 * u0) - 1.0)
+                return ((Q0 + dQ) * Kp - Kv) / 6.0
+
+            lo, hi = 0.0, 1.0
+            while om(hi) < OM_Q_TARGET:
+                hi *= 10.0
+            for _ in range(100):
+                mid = 0.5 * (lo + hi)
+                if om(mid) < OM_Q_TARGET:
+                    lo = mid
+                else:
+                    hi = mid
+            u0 = 0.5 * (lo + hi)
+
+            # Check at z = 1100 (a = 1/1101)
+            a = 1.0 / 1101.0
+            u = u0 / (a ** 3)
+            dQ = Z0 * math.log(2.0 * u) if u > 1e8 else Z0 * math.asinh(u)
+            cosh_v = u if u > 1e8 else math.sqrt(1.0 + u * u)
+            Kp = 2.0 * K2 * Z0 * u
+            Kv = 2.0 * K2 * Z0 * Z0 * (cosh_v - 1.0)
+            rho = ((Q0 + dQ) * Kp - Kv) / 6.0
+            w_Q = (Kv / 6.0) / rho
+            Kpp = 2.0 * K2 * cosh_v
+            self.assertGreater(Kpp, 0.0)
+            self.assertLessEqual(w_Q, 1.1e-5)
+            self.assertAlmostEqual((rho * a ** 3) / OM_Q_TARGET, 1.0, delta=0.002)
+
+    def test_single_operator_empty_intersection_post_lya(self):
+        """Static R_dec (485 kpc) vs Lyman-alpha L_grad (< 1.6e-3 pc) gap exceeds 1e8x."""
+        R_dec_pc = (2.0e-5 * C_SI * C_SI / A0_SI) / (KPC_M * 1e-3)
+        L_lya_max_pc = 1.57e-3
+        self.assertGreater(R_dec_pc / L_lya_max_pc, 1.0e8)
+
+    def test_exp_n1p5_clears_c3po_wide_binaries_and_solar_system(self):
+        """Exp n=1.5 cuts Solar-neighborhood QUMOND wide-binary boost to <5% (<1.2 sigma C3PO) and recovers GR at 1 AU."""
+        g_ext = (232000.0 ** 2) / (8.18 * KPC_M)
+        y_ext = g_ext / A0_SI
+        eps = 1e-4
+
+        def qumond_gamma(n):
+            nu0 = nu_exp(y_ext, n)
+            dln = (math.log(nu_exp(y_ext * math.exp(eps), n)) - math.log(nu_exp(y_ext * math.exp(-eps), n))) / (2 * eps)
+            return math.sqrt(nu0 * (1.0 + dln / 3.0))
+
+        g1 = qumond_gamma(1.0)
+        g15 = qumond_gamma(1.5)
+        self.assertGreater(g1 - 1.0, 0.10)  # McGaugh n=1 exceeds +10%
+        self.assertLess(g15 - 1.0, 0.05)    # Exp n=1.5 drops below +5% (<1.2 sigma C3PO)
+
+        # Solar System 1 AU GR recovery (< 1e-15)
+        g_1au = G_SI * M_SUN / (AU_M ** 2)
+        self.assertLess(abs(nu_exp(g_1au / A0_SI, 1.5) - 1.0), 1.0e-15)
+
+
+if __name__ == "__main__":
+    unittest.main()

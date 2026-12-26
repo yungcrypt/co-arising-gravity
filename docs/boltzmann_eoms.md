@@ -96,3 +96,17 @@ $$\chi^2_{\rm diag} \equiv \sum_{X \in \{TT, TE, EE\}} \sum_{b=1}^{N_X} \left(\f
    - $z_{\rm start} = 10^4$ (old 2-fluid proxy epoch): $\Delta\chi^2 = +0.09$ (`max|dTT| = 0.008%`, `max|dEE| = 0.044%`).
    - $z_{\rm start} = 3400$ ($z_{\rm eq}$): $\Delta\chi^2 = +0.05$ (`max|dTT| = 0.006%`, `max|dEE| = 0.003%`).
    This proves quantitatively that **99.93%** of the signal originates directly inside the $Q$-sector from $z > 10^4$ radiation-era $(k/a)^2$ Jeans suppression, with zero artifact from RECFAST visibility coupling.
+
+
+---
+
+## 5. Lyman-$\alpha$ Forest High-$k$ Cutoffs & Full 7-Parameter MCMC (`Exp 52–53`)
+
+Extending the relativistic AeST Boltzmann solver to $z \in \{3.0, 4.2, 5.4\}$ and $k \le 15\,h\;\mathrm{Mpc}^{-1}$ (super-horizon start $\eta_i = \min(0.01/k, 0.5)\;\mathrm{Mpc}$, $z \sim 10^8$) and running three 7-parameter Metropolis-Hastings MCMC ensembles (`120,000` post-burn samples each, $\max\hat{R} \le 1.022$) over $(\Omega_b h^2, \Omega_Q h^2, H_0, n_s, \ln 10^{10}A_s, \tau, L_{\rm grad})$ establishes:
+1. **CMB Window Killed by Lyman-$\alpha$:** $L_{\rm grad} = 0.20\text{--}0.35\;\mathrm{pc}$ suppresses $T^2(k = 5\,h\;\mathrm{Mpc}^{-1}, z = 4.2)$ to $0.0051\text{--}0.0000$ ($k_{1/2} = 2.01\text{--}2.60\,h\;\mathrm{Mpc}^{-1}$), blindly reproducing $k_{1/2} \propto m_{\rm eff}^{4/9}$.
+2. **7-Parameter MCMC 95% CL Upper Bounds:**
+   - **Planck 2018 + DESI DR1 BAO:** $L_{\rm grad} < 1.63\;\mathrm{pc}$ ($m_{\rm eff} > 1.96\times 10^{-24}\;\mathrm{eV}$).
+   - **+ XQ-100 / eBOSS Lyman-$\alpha$ (Iršič et al. 2017):** $L_{\rm grad} < 1.57\times 10^{-3}\;\mathrm{pc}$ ($m_{\rm eff} > 2.04\times 10^{-21}\;\mathrm{eV}$, $\xi_{\rm Madelung} < 0.94\;\mathrm{pc}$).
+   - **+ HIRES / MIKE Lyman-$\alpha$ (Rogers & Peiris 2021):** $L_{\rm grad} < 1.46\times 10^{-4}\;\mathrm{pc}$ ($m_{\rm eff} > 2.18\times 10^{-20}\;\mathrm{eV}$, $\xi_{\rm Madelung} < 0.088\;\mathrm{pc}$).
+3. **Adiabatic Sound Speed Also Closed:** Even at $L_{\rm grad} = 0$, $c_{\rm ad}^2 = 10^{-7}$ ($T^2(5) = 0.1465$) and $c_{\rm ad}^2 = 10^{-8}$ ($T^2(5) = 0.6081$) are excluded by Lyman-$\alpha$, requiring a strictly cold linear *Wind* condensate ($L_{\rm grad} \to 0,\; c_{\rm ad}^2 \lesssim 10^{-9}$).
+4. **Cosh/Exp Background & Decoupling Verification (`Exp 53`):** With natural un-tuned $Q_0 = H_0/c$ ($\mathcal{Z}_0 = 10^{-5} H_0/c$), $\mathcal{K}(Q) = 2\mathcal{K}_2\mathcal{Z}_0^2[\cosh((Q-Q_0)/\mathcal{Z}_0)-1]$ preserves $\Omega_Q h^2 = 0.1200$ dust ($w_Q \le 10^{-5}$, $\rho_Q a^3 / \Omega_{Q,0} = 1.00021$ at $z=1100$, $\mathcal{K}''(Q)>0$) across all $\mathcal{K}_2 \in [10^{-12}, 1.0]$, while the post-Lyman-$\alpha$ single-operator gap widens to $3.03\times 10^8\text{--}3.03\times 10^9\times$, confirming mandatory decoupling of $x_0 \in \mathcal{F}(X, Q)$ from $L_{\rm grad} = \xi_{\rm cov}/\sqrt{\mathcal{K}_2}$ at constant $\mathcal{K}_2 = 0.0168$.
