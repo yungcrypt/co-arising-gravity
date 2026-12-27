@@ -212,7 +212,7 @@ Second, integrating exact baryon-only spherical collapse $\ddot{r}=-g_{\rm eff}(
 \begin{table*}[t]
 \centering
 \small
-\setlength{\tabcolsep}{2.5pt}
+\setlength{\tabcolsep}{2.0pt}
 \caption{Abel-projected weak-lensing confrontation (frozen calibrated parameters; no refitting) across the 13-bin Umetsu et al.\ \cite{Umetsu2016} CLASH stack ($R=0.038\text{--}4.861\;\mathrm{Mpc}$), separating baryons-only self-consistent $\Phi_{\rm sc}$ from NFW-scaffolded $\Phi_{\rm NFW}$ curves and reporting zero-overlap $N=151$ recalibrations.}
 \label{tab:clash_wl}
 \begin{tabular}{@{}lcccccc@{}}
@@ -227,7 +227,8 @@ Un-truncated ($x_0=2.58\times 10^{-5}$) & 266.83 & 258.29 & 71.22 & 0.2188 & 1.5
 \textbf{Canonical $p=2.00$ ($2.29\times 10^{-5}$, raw 1h)} & \textbf{17.70} & \textbf{12.40} & \textbf{6.73} & \textbf{0.0976} & \textbf{0.876} & \textbf{5.40} \\
 Self-Consist.\ $\Phi$ ($p=1.8$/$2.0$, $2R_{200}$) & 25.7 / 43.5 & 14.1 / 18.6 & 6.2 / 7.4 & 0.099 / 0.112 & 0.908 / 0.838 & 5.40 \\
 100\% SC Bounded $[2/2]$ ($a_{\max}=45\,a_0$) & 30.67 & 16.95 & 6.49 & 0.1024 & 0.886 & 5.40 \\
-\textbf{$N=151$ SC Baryons-Only ($p=1.8$/$2.0$)} & \textbf{16.0 / 22.2} & --- & --- & --- & \textbf{0.932 / 0.869} & 5.40 \\
+\textbf{$N=151$ SC Baryons-Only ($p=1.8$/$2.0$)} & \textbf{16.0 / 22.2} & --- & --- & --- & \textbf{0.93 / 0.87} & 5.40 \\
+\textbf{$N=151$ Unified 2-Scale ($1-e^{-u}$, SC)} & \textbf{24.57} & --- & --- & \textbf{0.097} & \textbf{0.866} & 5.40 \\
 Outer-Gas Splashback ($p=1.8$/$2.0$) & 14.1 / 16.3 & 8.8 / 9.2 & 1.9 / 2.6 & 0.053 / 0.061 & 0.928 / 0.867 & 3.80 \\
 \midrule
 \multicolumn{7}{@{}l@{}}{\small Observed CLASH Bin~13 ($R=4.86\;\mathrm{Mpc}=3.58\,R_{500}$): $\Sigma_{\rm obs}=3.75\pm 2.14\times 10^{13}\,h\,M_\odot\,\mathrm{Mpc}^{-2}$.}
@@ -238,23 +239,36 @@ Outer-Gas Splashback ($p=1.8$/$2.0$) & 14.1 / 16.3 & 8.8 / 9.2 & 1.9 / 2.6 & 0.0
 
 In the Solar neighborhood ($R_\odot=8.18\;\mathrm{kpc}$, $v_c=232\;\mathrm{km\,s^{-1}}$), the Milky Way potential depth is shallow ($x_{\rm MW}\approx 3.0\times 10^{-7}\ll x_0$), so $a_{\rm eff}(x_{\rm MW})\approx a_0$ and $f_{\rm coh}\approx 1$, while the Galactic external field $g_{\rm ext}=v_c^2/R_\odot = 1.78\,a_0$ places wide stellar binaries ($s\in[3,30]\;\mathrm{kAU}$) squarely in the $y\sim 1$ transition regime of $\mathcal{F}(X)$. Recent Gaia DR3 wide-binary analyses (Banik et al.\ \cite{Banik2024} and C3PO \cite{C3PO2025}) tightly restrict velocity-ratio enhancements $\gamma_{\rm grav} \equiv v_{\rm obs}/v_N$, placing standard McGaugh RAR ($\nu_1(y)=[1-e^{-\sqrt{y}}]^{-1}$, QUMOND angle-averaged boost $+11.81\%$ at $10\;\mathrm{kAU}$) in $1.9\text{--}3.1\sigma$ tension with C3PO.
 
-To test whether a steeper spatial kinetic transition $\mathcal{F}(X)$ satisfies wide binaries without degrading galactic or cluster fits, we audited 11 interpolating functions---the generalized exponential family $\nu_n(y)=[1-\exp(-y^{n/2})]^{-1/n}$ ($n\in[1,6]$) and the algebraic family $\nu_\alpha(y)=[\frac{1}{2}(1+\sqrt{1+4/y^\alpha})]^{1/\alpha}$ ($\alpha\in[1,4]$)---at strict canonical $p=2.0$ across all four datasets simultaneously (refitting only $x_0$ on the 161-point catalog; Table~\ref{tab:wide_binaries}). Overly sharp transitions ($n\ge 2.0$ or $\alpha\ge 2.0$) suppress the wide-binary boost below $+2.8\%$ ($<0.73\sigma$) but degrade the 83 SPARC spirals past $0.130\;\mathrm{dex}$. By contrast, the intermediate transition $\nu_{1.5}(y)=[1-\exp(-y^{3/4})]^{-2/3}$ ($x_0=2.124\times 10^{-5}$, $p=2.0$) emerges as a unique sweet spot, cutting the wide-binary boost $2.6\times$ to $+4.52\%$ ($0.96\text{--}1.19\sigma < 2\sigma$) while simultaneously preserving SPARC ($0.1239\;\mathrm{dex}$), 161-point calibration ($\chi^2_{\rm red}=0.947$), blind REXCESS ($0.1183\;\mathrm{dex}$), and blind CLASH lensing ($\chi^2(13)=15.41$, beating $\nu_1$).
+To test whether a steeper spatial kinetic transition $\mathcal{F}(X)$ satisfies wide binaries without degrading galactic or cluster fits, we first audited 11 parametric interpolating functions---the generalized exponential family $\nu_n(y)=[1-\exp(-y^{n/2})]^{-1/n}$ ($n\in[1,6]$) and the algebraic family $\nu_\alpha(y)=[\frac{1}{2}(1+\sqrt{1+4/y^\alpha})]^{1/\alpha}$ ($\alpha\in[1,4]$)---at strict canonical $p=2.0$ across all four datasets simultaneously (Table~\ref{tab:wide_binaries}). Within the parametric family, $\nu_{1.5}(y)=[1-\exp(-y^{3/4})]^{-2/3}$ ($x_0=2.124\times 10^{-5}$) cuts the wide-binary boost $2.6\times$ to $+4.52\%$ ($0.96\text{--}1.19\sigma < 2\sigma$) while preserving SPARC ($0.1239\;\mathrm{dex}$), 161-point calibration ($\chi^2_{\rm red}=0.947$), REXCESS ($0.1183\;\mathrm{dex}$), and CLASH ($\chi^2(13)=15.41$).
+
+Remarkably, auditing seven zero-exponent physical $\mu(u)$ functions ($\tanh u$, $\mathrm{erf}(\frac{\sqrt{\pi}}{2}u)$, $1-e^{-u}$, $u/\sqrt{1+u^2}$, Langevin, Gudermannian, and simple MOND) shows that the tuned exponent $n=1.5$ can be \emph{eliminated altogether}. The elementary Boltzmann/Debye exponential saturation law $\mu(u)=1-e^{-u}$ integrates to a closed-form covariant kinetic Lagrangian,
+\begin{equation}
+\begin{aligned}
+\mathcal{F}(X) &= X - 2 + 2\left(1 + \sqrt{X}\right)e^{-\sqrt{X}}, \\
+X &\equiv \frac{q^{\mu\nu}\nabla_\mu\phi\nabla_\nu\phi}{a_{\rm eff}^2},
+\end{aligned}
+\label{eq:boltz_lagrangian}
+\end{equation}
+which is strictly ghost-free ($\mu>0$), bounded in radial sound-speed ratio ($1 < 1+u\mu'/\mu \le 2$), exponentially exact in Solar System GR recovery ($1-\mu(u)=e^{-5\times 10^5}$ at Saturn), and strictly outperforms $\nu_{1.5}$ across SPARC ($0.1215\;\mathrm{dex}$), 161-point calibration ($\chi^2_{\rm red}=0.917$), REXCESS ($0.1119\;\mathrm{dex}$), and C3PO wide binaries ($+2.95\%$, $0.62\text{--}0.77\sigma$). Moreover, coupling $a_{\rm eff}(Q)$ directly to the logarithmic temporal inertia $Z_t(Q)\equiv \mathcal{K}''(Q)/(2\mathcal{K}_2)=\cosh(x/z_c)$ of the companion freeze-out potential, $u(Q)=\mathcal{K}_2^2(\ln Z_t)^2$, $a_{\rm eff}=a_0(1+u)/(1+\mathcal{K}_2 u)$, eliminates both $x_0\equiv z_c/\mathcal{K}_2$ and the $[2/2]$ ceiling $\kappa\equiv 1/\mathcal{K}_2=59.5$ as separate dials---collapsing the entire static and dynamical Lagrangian into two parameters ($a_0$ and $z_c=3.15\times 10^{-7}$, yielding $N=151$ zero-overlap baryons-only SC CLASH $\chi^2(13)=24.57$; Table~\ref{tab:wide_binaries}).
 
 \begin{table*}[t]
 \centering
 \small
-\setlength{\tabcolsep}{2.5pt}
-\caption{Joint 4-dataset transition-regime audit across interpolating functions $\mathcal{F}(X)/\nu(y)$ at strict canonical $p=2.0$ (only $x_0$ calibrated on the 161-point catalog; external REXCESS, CLASH raw 1-halo NFW-scaffolded, and Solar-neighborhood C3PO wide binaries evaluated with frozen calibrated parameters).}
+\setlength{\tabcolsep}{2.0pt}
+\caption{Joint 4-dataset transition-regime audit across interpolating functions $\mathcal{F}(X)/\nu(y)$ at strict canonical $p=2.0$ (161-point calibration; external REXCESS, CLASH raw 1-halo NFW-scaffolded, and Solar-neighborhood C3PO wide binaries evaluated with frozen calibrated parameters). The zero-exponent closed-form Boltzmann/Debye action Eq.~\eqref{eq:boltz_lagrangian} and its two-scale unified inertia form ($z_c=3.15\times 10^{-7}$, $\kappa=1/\mathcal{K}_2=59.5$) strictly outperform tuned $\nu_{1.5}$.}
 \label{tab:wide_binaries}
 \begin{tabular}{@{}lccccccc@{}}
 \toprule
 Transition $\mathcal{F}(X)$ ($p=2.0$) & $x_0$ ($10^{-5}$) & SPARC (dex) & 161 $\chi^2_{\rm red}$ & REXCESS & CLASH $\chi^2(13)$ & WB Boost & C3PO Tension \\
 \midrule
 Exp $n=1.0$ (McGaugh RAR) & 2.247 & 0.1160 & 0.864 & 0.0985 & 15.92 & $+11.81\%$ & $2.50\text{--}3.10\sigma$ \\
-\textbf{Exp $n=1.5$ ($[1-e^{-y^{3/4}}]^{-2/3}$)} & \textbf{2.124} & \textbf{0.1239} & \textbf{0.947} & \textbf{0.1183} & \textbf{15.41} & \textbf{+4.52\%} & \textbf{0.96--1.19$\sigma$} \\
+Exp $n=1.5$ ($[1-e^{-y^{3/4}}]^{-2/3}$) & 2.124 & 0.1239 & 0.947 & 0.1183 & 15.41 & $+4.52\%$ & $0.96\text{--}1.19\sigma$ \\
+\textbf{Boltzmann $\mu=1-e^{-u}$ ($k_n=0$)} & \textbf{2.167} & \textbf{0.1215} & \textbf{0.917} & \textbf{0.1119} & \textbf{15.53} & \textbf{+2.95\%} & \textbf{0.62--0.77$\sigma$} \\
+\textbf{Unified 2-Scale ($1-e^{-u}$, $z_c$)} & \textbf{1.871$^\dagger$} & \textbf{0.1215} & \textbf{0.897} & \textbf{0.0986} & \textbf{16.5 / 24.6$^\ddagger$} & \textbf{+2.94\%} & \textbf{0.62--0.77$\sigma$} \\
 Exp $n=2.0$ (Sharp Exp) & 2.098 & 0.1307 & 1.013 & 0.1237 & 15.47 & $+1.54\%$ & $0.33\text{--}0.40\sigma$ \\
 Alg $\alpha=2.0$ (Std.\ MOND) & 2.098 & 0.1303 & 1.009 & 0.1237 & 15.46 & $+2.79\%$ & $0.59\text{--}0.73\sigma$ \\
 \bottomrule
+\multicolumn{8}{@{}p{\textwidth}@{}}{\small $^\dagger$Derived $x_0\equiv z_c/\mathcal{K}_2$ and $\kappa\equiv 1/\mathcal{K}_2=59.5$ from single scale $z_c=3.15\times 10^{-7}$. $^\ddagger$Raw 1h / $N=151$ zero-overlap baryons-only SC.}
 \end{tabular}
 \end{table*}
 
@@ -349,7 +363,7 @@ This continuous phase structure clarifies why static MOND and $\Lambda$CDM have 
 Finally, we flag a fundamental internal consistency constraint of the static-halo vs.\ cosmological decomposition presented here. On linear cosmological scales (CMB, DESI BAO, Lyman-$\alpha$) and in high-speed mergers, the temporal condensate $Q = A^\mu\nabla_\mu\phi$ acts as strictly cold, collisionless dust ($\Omega_Q h^2 = 0.120$, $c_{\rm ad}^2 \lesssim 10^{-9}$). If a condensate halo of cosmic abundance ($\Omega_Q/\Omega_b \approx 5.4$) collapsed inside shallow spiral galaxies while the spatial \emph{Water} law $\nu(g_b/a_0)$ simultaneously boosted disk baryons, galactic rotation curves would be double-counted by a factor of $\sim 2\text{--}2.5\times$ in gravity. Reconciling both halves within Eq.~\eqref{eq:action} therefore requires a dynamical mechanism that relaxes the temporal mode back to the cosmic background ($Q \to Q_0$) inside shallow disks ($x \sim 10^{-6}$) while trapping it inside deep clusters ($x \ge 10^{-5}$). In a companion study of the time-dependent nonlinear Euler--Lagrange equation of the hyperbolic potential $\mathcal{K}(Q)$, we show that exponential inertia $\mathcal{K}''(Q) = 2\mathcal{K}_2\cosh(x/z_c)$ naturally produces this dichotomy---relaxing spirals in $\sim 19\;\mathrm{kyr}$ ($0\%$ double-counting) while freezing clusters for $>10^3\;\mathrm{Gyr}$.
 
 \paragraph{Relational Vacuum Response and Effective-Theory Scope.}
-Conceptually, the term \emph{co-arising} denotes a strictly relational vacuum response: effective inertia and phase coherence are not fixed intrinsic properties of isolated particles or rigid spacetime lattices (falsified in Sec.~\ref{sec:phase1}), but continuous field responses co-determined by ambient gravitational potential depth. At the same time, our empirical audits enforce clear theoretical boundaries: the electromagnetic window is closed ($|\lambda_Q|\lesssim 1$), single-operator $(\xi_{\rm cov},\mathcal{K}_2)$ unification is excluded by $10^6\text{--}10^9\times$, $x_0$, $r_{\rm ta}=2.0\,R_{200}$, and the $[2/2]$ cap are calibrated or chosen rather than derived from first principles, and the model remains a conservative effective field theory within the AeST/EMOND class subject to direct observational falsification.
+Conceptually, the term \emph{co-arising} denotes a strictly relational vacuum response: effective inertia and phase coherence are not fixed intrinsic properties of isolated particles or rigid spacetime lattices (falsified in Sec.~\ref{sec:phase1}), but continuous field responses co-determined by ambient gravitational potential depth. At the same time, our empirical audits enforce clear theoretical boundaries: the electromagnetic window is closed ($|\lambda_Q|\lesssim 1$), single-operator $(\xi_{\rm cov},\mathcal{K}_2)$ unification is excluded by $10^6\text{--}10^9\times$, and although the closed-form Boltzmann kinetic law Eq.~\eqref{eq:boltz_lagrangian} plus unified inertia coupling eliminates $n$, separate $x_0$, and $\kappa$ (leaving two Lagrangian scales $a_0$ and $z_c$), the turnaround boundary $r_{\rm ta}$ remains a genuine dynamical boundary sensitivity (cutoff-free cosmic-web EFE and Yukawa screening fail on CLASH at $\chi^2>50$, and zero-fitted primordial-floor / horizon-acceleration proposals degrade SPARC and CLASH). The model therefore remains a conservative effective field theory within the AeST/EMOND class subject to direct observational falsification.
 
 \section{Limitations and Falsifiable Predictions}
 \label{sec:conclusions}

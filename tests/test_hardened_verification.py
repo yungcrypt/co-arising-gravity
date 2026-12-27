@@ -85,6 +85,29 @@ class TestHardenedVerification(unittest.TestCase):
         g_1au = G_SI * M_SUN / (AU_M ** 2)
         self.assertLess(abs(nu_exp(g_1au / A0_SI, 1.5) - 1.0), 1.0e-15)
 
+    def test_boltzmann_zero_exponent_and_unified_inertia_law(self):
+        """Zero-exponent mu(u) = 1 - exp(-u) clears C3PO (<3.2%, <0.8 sigma) & GR, and Unified Inertia derives x_0 and kappa."""
+        from co_arising_gravity.gravity import a_eff_unified, mu_boltz, nu_boltz
+
+        g_ext = (232000.0 ** 2) / (8.18 * KPC_M)
+        y_ext = g_ext / A0_SI
+        eps = 1e-4
+        nu0 = nu_boltz(y_ext)
+        dln = (math.log(nu_boltz(y_ext * math.exp(eps))) - math.log(nu_boltz(y_ext * math.exp(-eps)))) / (2.0 * eps)
+        gamma_b = math.sqrt(nu0 * (1.0 + dln / 3.0))
+        self.assertLess(gamma_b - 1.0, 0.032)  # +2.95% (< 0.77 sigma C3PO)
+
+        # Solar System 1 AU exact GR recovery
+        g_1au = G_SI * M_SUN / (AU_M ** 2)
+        self.assertLess(abs(nu_boltz(g_1au / A0_SI) - 1.0), 1.0e-15)
+        self.assertGreater(mu_boltz(0.5), 0.0)
+
+        # Unified Inertia Law saturation ceiling kappa = 1 / K_2 = 59.495
+        k2 = 0.016808
+        z_c = 3.145e-7
+        self.assertAlmostEqual(a_eff_unified(0.0, z_c=z_c, k2=k2) / A0_SI, 1.0, places=12)
+        self.assertAlmostEqual(a_eff_unified(1.0, z_c=z_c, k2=k2) / A0_SI, 1.0 / k2, delta=0.05)
+
 
 if __name__ == "__main__":
     unittest.main()

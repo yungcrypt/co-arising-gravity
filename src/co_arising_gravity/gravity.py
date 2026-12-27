@@ -40,6 +40,56 @@ def nu_mond(y: float) -> float:
     return 1.0 / (1.0 - math.exp(-math.sqrt(y)))
 
 
+def mu_boltz(u: float) -> float:
+    """Zero-exponent Boltzmann/Debye interpolating function mu(u) = 1 - exp(-u),
+    derived from the closed-form kinetic Lagrangian F(X) = X - 2 + 2(1 + sqrt(X)) exp(-sqrt(X))."""
+    if u < 0.0:
+        raise ValueError("Argument u must be non-negative.")
+    return 1.0 - math.exp(-min(u, 60.0))
+
+
+def nu_boltz(y: float) -> float:
+    """Exact inverse of y = u * (1 - exp(-u)), returning nu(y) = u / y."""
+    if y <= 0.0:
+        raise ValueError("Argument y must be strictly positive.")
+    if y > 50.0:
+        return 1.0
+    if y < 1e-10:
+        return 1.0 / math.sqrt(y)
+    lo = max(y, math.sqrt(y)) * 0.5
+    hi = max(y, math.sqrt(y)) * 2.5
+    while lo * mu_boltz(lo) > y:
+        lo *= 0.5
+    while hi * mu_boltz(hi) < y:
+        hi *= 2.0
+    for _ in range(52):
+        mid = 0.5 * (lo + hi)
+        if mid * mu_boltz(mid) < y:
+            lo = mid
+        else:
+            hi = mid
+    return 0.5 * (lo + hi) / y
+
+
+def a_eff_unified(
+    phi_over_c2: float,
+    z_c: float = 3.145e-7,
+    k2: float = 0.016808,
+    a0: float = A0_M_S2,
+    bounded: bool = True,
+) -> float:
+    """Unified Inertia Law collapsing (x_0, z_c, kappa) into ONE Q-sector scale z_c:
+      Z_t = cosh(|Phi|/(c^2 z_c)),  u = K_2^2 (ln Z_t)^2,
+      a_eff = a0 * (1 + u) / (1 + K_2 * u)   [derives x_0 = z_c/K_2 and kappa = 1/K_2 = 59.5].
+    """
+    az = abs(phi_over_c2) / z_c
+    ln_c = (az - math.log(2.0)) if az > 30.0 else math.log(math.cosh(az))
+    u = (k2 * ln_c) ** 2
+    if bounded:
+        return a0 * (1.0 + u) / (1.0 + k2 * u)
+    return a0 * (1.0 + u)
+
+
 def g_void(
     g_int: float,
     g_ext: float,
