@@ -108,6 +108,31 @@ class TestHardenedVerification(unittest.TestCase):
         self.assertAlmostEqual(a_eff_unified(0.0, z_c=z_c, k2=k2) / A0_SI, 1.0, places=12)
         self.assertAlmostEqual(a_eff_unified(1.0, z_c=z_c, k2=k2) / A0_SI, 1.0 / k2, delta=0.05)
 
+    def test_spatial_cubic_galileon_screens_wide_binaries_not_galaxies(self):
+        """Spatial Cubic Galileon at l_V = l_Q/K_2 = 26.8 pc suppresses 10 kAU WB boost < 1% while shifting 10 kpc spiral < 0.002 dex."""
+        from co_arising_gravity.gravity import galileon_vainshtein_g_phi, nu_boltz
+
+        pc_m = KPC_M * 1.0e-3
+        l_v_m = (0.45 / 0.016808) * pc_m  # 26.8 pc = l_Q / K_2 (zero new scale!)
+        # 10 kAU 1.5 M_sun wide binary in self-consistent MW field (u_ext=1.777, y_N,ext=1.476)
+        r_wb = 10.0e3 * AU_M
+        g_n_wb = G_SI * (1.5 * M_SUN) / (r_wb ** 2)
+        y_n_ext = 1.7768 * (1.0 - math.exp(-1.7768))
+        y_tot = math.hypot(g_n_wb / A0_SI, y_n_ext)
+        eps = 1e-4
+        dln = (math.log(nu_boltz(y_tot * math.exp(eps))) - math.log(nu_boltz(y_tot * math.exp(-eps)))) / (2.0 * eps)
+        g_unscr = g_n_wb * nu_boltz(y_tot) * (1.0 + ((y_n_ext / y_tot) ** 2) * dln / 3.0)
+        g_phi_wb = galileon_vainshtein_g_phi(max(0.0, g_unscr - g_n_wb), r_wb, A0_SI, l_v_m)
+        boost_wb = math.sqrt((g_n_wb + g_phi_wb) / g_n_wb) - 1.0
+        self.assertLess(boost_wb, 0.01)  # < +1.0% (actual +0.50%)
+
+        # 10 kpc spiral galaxy (g_bar = 0.2 a_0) remains unscreened (< 0.002 dex shift)
+        g_n_gal = 0.2 * A0_SI
+        g_unscr_gal = g_n_gal * nu_boltz(0.2)
+        g_phi_gal = galileon_vainshtein_g_phi(g_unscr_gal - g_n_gal, 10.0 * KPC_M, A0_SI, l_v_m)
+        shift_dex = abs(math.log10((g_n_gal + g_phi_gal) / g_unscr_gal))
+        self.assertLess(shift_dex, 0.002)
+
 
 if __name__ == "__main__":
     unittest.main()

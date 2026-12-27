@@ -105,6 +105,25 @@ def g_void(
     return g_int * nu_mond(g_tot / a_local)
 
 
+def galileon_vainshtein_g_phi(
+    g_extra: float,
+    r_m: float,
+    a_eff_val: float,
+    l_v_m: float,
+) -> float:
+    """Strictly second-order Spatial Cubic Galileon Vainshtein screening for the extra Water field g_phi:
+      g_phi + (2 * l_V / (r * a_eff)) * g_phi^2 = g_extra
+      => g_phi = 2 * g_extra / [1 + sqrt(1 + 8 * (l_V / r) * (g_extra / a_eff))].
+
+    Cubic O(delta_phi^3) => identically zero linear CMB/Lyman-alpha shift;
+    r_V / r_M = (2 l_V / r_M)^(1/3) screens wide binaries while leaving galaxies unscreened.
+    """
+    if l_v_m <= 0.0 or g_extra <= 0.0:
+        return max(0.0, g_extra)
+    q = (2.0 * l_v_m / (r_m * a_eff_val)) * g_extra
+    return (2.0 * g_extra) / (1.0 + math.sqrt(1.0 + 4.0 * q))
+
+
 def sigma_void(g_void_val: float, r_e_m: float) -> float:
     """Internal 1D velocity dispersion sigma_Void = sqrt(g_Void * R_e / 3) [m/s]."""
     return math.sqrt((g_void_val * r_e_m) / 3.0)
