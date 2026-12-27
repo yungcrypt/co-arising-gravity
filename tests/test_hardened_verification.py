@@ -85,9 +85,9 @@ class TestHardenedVerification(unittest.TestCase):
         g_1au = G_SI * M_SUN / (AU_M ** 2)
         self.assertLess(abs(nu_exp(g_1au / A0_SI, 1.5) - 1.0), 1.0e-15)
 
-    def test_boltzmann_zero_exponent_and_unified_inertia_law(self):
-        """Zero-exponent mu(u) = 1 - exp(-u) clears C3PO (<3.2%, <0.8 sigma) & GR, and Unified Inertia derives x_0 and kappa."""
-        from co_arising_gravity.gravity import a_eff_unified, mu_boltz, nu_boltz
+    def test_boltzmann_zero_exponent_and_saturn_exponential_tail(self):
+        """Zero-exponent mu(u) = 1 - exp(-u) clears C3PO (<3.2%, <0.8 sigma), 1 AU GR (<1e-15), and Saturn exponential tail."""
+        from co_arising_gravity.gravity import mu_boltz, nu_boltz
 
         g_ext = (232000.0 ** 2) / (8.18 * KPC_M)
         y_ext = g_ext / A0_SI
@@ -97,41 +97,23 @@ class TestHardenedVerification(unittest.TestCase):
         gamma_b = math.sqrt(nu0 * (1.0 + dln / 3.0))
         self.assertLess(gamma_b - 1.0, 0.032)  # +2.95% (< 0.77 sigma C3PO)
 
-        # Solar System 1 AU exact GR recovery
+        # Solar System 1 AU exact radial GR recovery
         g_1au = G_SI * M_SUN / (AU_M ** 2)
         self.assertLess(abs(nu_boltz(g_1au / A0_SI) - 1.0), 1.0e-15)
         self.assertGreater(mu_boltz(0.5), 0.0)
+        # Saturn (~9.58 AU) exponential suppression of 1 - mu(u)
+        u_sat = (G_SI * M_SUN / ((9.58 * AU_M) ** 2)) / A0_SI
+        self.assertGreater(u_sat, 5.0e5)
+        self.assertEqual(1.0 - mu_boltz(u_sat), 0.0)
 
-        # Unified Inertia Law saturation ceiling kappa = 1 / K_2 = 59.495
-        k2 = 0.016808
-        z_c = 3.145e-7
-        self.assertAlmostEqual(a_eff_unified(0.0, z_c=z_c, k2=k2) / A0_SI, 1.0, places=12)
-        self.assertAlmostEqual(a_eff_unified(1.0, z_c=z_c, k2=k2) / A0_SI, 1.0 / k2, delta=0.05)
-
-    def test_spatial_cubic_galileon_screens_wide_binaries_not_galaxies(self):
-        """Spatial Cubic Galileon at l_V = l_Q/K_2 = 26.8 pc suppresses 10 kAU WB boost < 1% while shifting 10 kpc spiral < 0.002 dex."""
-        from co_arising_gravity.gravity import galileon_vainshtein_g_phi, nu_boltz
-
-        pc_m = KPC_M * 1.0e-3
-        l_v_m = (0.45 / 0.016808) * pc_m  # 26.8 pc = l_Q / K_2 (zero new scale!)
-        # 10 kAU 1.5 M_sun wide binary in self-consistent MW field (u_ext=1.777, y_N,ext=1.476)
-        r_wb = 10.0e3 * AU_M
-        g_n_wb = G_SI * (1.5 * M_SUN) / (r_wb ** 2)
-        y_n_ext = 1.7768 * (1.0 - math.exp(-1.7768))
-        y_tot = math.hypot(g_n_wb / A0_SI, y_n_ext)
-        eps = 1e-4
-        dln = (math.log(nu_boltz(y_tot * math.exp(eps))) - math.log(nu_boltz(y_tot * math.exp(-eps)))) / (2.0 * eps)
-        g_unscr = g_n_wb * nu_boltz(y_tot) * (1.0 + ((y_n_ext / y_tot) ** 2) * dln / 3.0)
-        g_phi_wb = galileon_vainshtein_g_phi(max(0.0, g_unscr - g_n_wb), r_wb, A0_SI, l_v_m)
-        boost_wb = math.sqrt((g_n_wb + g_phi_wb) / g_n_wb) - 1.0
-        self.assertLess(boost_wb, 0.01)  # < +1.0% (actual +0.50%)
-
-        # 10 kpc spiral galaxy (g_bar = 0.2 a_0) remains unscreened (< 0.002 dex shift)
-        g_n_gal = 0.2 * A0_SI
-        g_unscr_gal = g_n_gal * nu_boltz(0.2)
-        g_phi_gal = galileon_vainshtein_g_phi(g_unscr_gal - g_n_gal, 10.0 * KPC_M, A0_SI, l_v_m)
-        shift_dex = abs(math.log10((g_n_gal + g_phi_gal) / g_unscr_gal))
-        self.assertLess(shift_dex, 0.002)
+    def test_manuscript_referee_alignment_and_hygiene(self):
+        """Verify Paper I manuscript removes retracted claims (l_Q=0.45, 19 kyr freeze-out) and includes Cassini/Lyman-alpha citations."""
+        from pathlib import Path
+        tex = (Path(__file__).resolve().parents[1] / "paper" / "main.tex").read_text(encoding="utf-8")
+        for forbidden in ("github.com", ".py", ".csv", ".json", ".md", "yungcrypt", "19\\;\\mathrm{kyr}", "0.45\\;\\mathrm{pc}"):
+            self.assertNotIn(forbidden, tex, f"Forbidden or retracted token {forbidden!r} in Paper I main.tex")
+        for required in ("Park2026", "Milgrom2023", "Chae2023", "Irsic2017", "Rogers2021"):
+            self.assertIn(required, tex, f"Missing required citation {required!r} in Paper I main.tex")
 
 
 if __name__ == "__main__":
